@@ -30,7 +30,13 @@
     "phase": "registration",
     "phase_started_at": "2026-11-28T17:39:00Z",
     "phase_deadline": "2026-11-29T05:39:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna",
+        "at": "2026-11-28T19:52:29Z"
+      }
+    ],
     "game_data": {
       "host_signups_ignored": [
         {
@@ -313,7 +319,7 @@
       "name": "Jack Menna",
       "games": 2,
       "wins": 0,
-      "points": 35,
+      "points": 45,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -329,6 +335,9 @@
         "emoji_pictionary": {
           "games": 1,
           "wins": 0,
+          "points": 10
+        },
+        "battleship": {
           "points": 10
         }
       }
@@ -468,7 +477,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-28T19:40:00Z",
+  "last_checked_at": "2026-11-28T21:40:00Z",
   "round_history": [
     {
       "round": 3,
