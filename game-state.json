@@ -35,6 +35,11 @@
         "user_id": "925667633",
         "name": "Jack Menna",
         "at": "2026-11-28T19:52:29Z"
+      },
+      {
+        "user_id": "927087872",
+        "name": "Allie Siblock",
+        "at": "2026-11-28T22:01:10Z"
       }
     ],
     "game_data": {
@@ -477,7 +482,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-28T21:40:00Z",
+  "last_checked_at": "2026-11-28T23:40:00Z",
   "round_history": [
     {
       "round": 3,
