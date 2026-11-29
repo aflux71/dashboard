@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 8,
     "status": "active",
-    "phase": "word_2",
-    "phase_started_at": "2026-11-29T15:40:00Z",
-    "phase_deadline": "2026-11-29T17:10:00Z",
+    "phase": "word_3",
+    "phase_started_at": "2026-11-29T17:40:00Z",
+    "phase_deadline": "2026-11-29T19:10:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -64,11 +64,28 @@
         {
           "word": "KANGAROO",
           "category": "Animals",
-          "guessed_letters": [],
-          "wrong_guesses": [],
+          "guessed_letters": [
+            "A",
+            "E"
+          ],
+          "wrong_guesses": [
+            "E"
+          ],
           "solved": false,
           "solver": null,
-          "guessers": {}
+          "guessers": {
+            "A": {
+              "user_id": "925667633",
+              "name": "Jack Menna",
+              "correct": true
+            },
+            "E": {
+              "user_id": "927087872",
+              "name": "Allie Siblock",
+              "correct": false
+            }
+          },
+          "timed_out": true
         },
         {
           "word": "PORTUGAL",
@@ -98,9 +115,11 @@
           "guessers": {}
         }
       ],
-      "current_word": 2,
-      "word_posted_at": "2026-11-29T15:40:00Z",
-      "scores": {}
+      "current_word": 3,
+      "word_posted_at": "2026-11-29T17:40:00Z",
+      "scores": {
+        "925667633": 5
+      }
     }
   },
   "players": {
@@ -375,7 +394,7 @@
       "name": "Jack Menna",
       "games": 2,
       "wins": 0,
-      "points": 45,
+      "points": 80,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -394,7 +413,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 10
+          "points": 45
         }
       }
     },
@@ -539,7 +558,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T15:40:00Z",
+  "last_checked_at": "2026-11-29T17:40:00Z",
   "round_history": [
     {
       "round": 3,
