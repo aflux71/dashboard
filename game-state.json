@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 7,
+  "total_rounds_played": 8,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,134 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "hangman",
-    "round_number": 8,
-    "status": "active",
-    "phase": "word_5",
-    "phase_started_at": "2026-11-29T21:40:00Z",
-    "phase_deadline": "2026-11-29T23:10:00Z",
-    "registered_players": [
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna",
-        "at": "2026-11-28T19:52:29Z"
-      },
-      {
-        "user_id": "927087872",
-        "name": "Allie Siblock",
-        "at": "2026-11-28T22:01:10Z"
-      }
-    ],
-    "game_data": {
-      "host_signups_ignored": [
-        {
-          "id": "855006401",
-          "name": "Robert Achal",
-          "at": "2026-11-28T17:58:31Z"
-        }
-      ],
-      "words": [
-        {
-          "word": "LASAGNA",
-          "category": "Food",
-          "guessed_letters": [],
-          "wrong_guesses": [],
-          "solved": false,
-          "solver": null,
-          "guessers": {},
-          "timed_out": true
-        },
-        {
-          "word": "KANGAROO",
-          "category": "Animals",
-          "guessed_letters": [
-            "A",
-            "E"
-          ],
-          "wrong_guesses": [
-            "E"
-          ],
-          "solved": false,
-          "solver": null,
-          "guessers": {
-            "A": {
-              "user_id": "925667633",
-              "name": "Jack Menna",
-              "correct": true
-            },
-            "E": {
-              "user_id": "927087872",
-              "name": "Allie Siblock",
-              "correct": false
-            }
-          },
-          "timed_out": true
-        },
-        {
-          "word": "PORTUGAL",
-          "category": "Countries",
-          "guessed_letters": [
-            "A",
-            "C"
-          ],
-          "wrong_guesses": [
-            "C"
-          ],
-          "solved": false,
-          "solver": null,
-          "guessers": {
-            "A": {
-              "user_id": "927087872",
-              "name": "Allie Siblock",
-              "correct": true
-            },
-            "C": {
-              "user_id": "875533728",
-              "name": "Rachel Meighan",
-              "correct": false
-            }
-          },
-          "timed_out": true
-        },
-        {
-          "word": "CURLING",
-          "category": "Sports",
-          "guessed_letters": [
-            "B"
-          ],
-          "wrong_guesses": [
-            "B"
-          ],
-          "solved": false,
-          "solver": null,
-          "guessers": {
-            "B": {
-              "user_id": "927087872",
-              "name": "Allie Siblock",
-              "correct": false
-            }
-          },
-          "timed_out": true
-        },
-        {
-          "word": "GHOSTBUSTERS",
-          "category": "Movies",
-          "guessed_letters": [],
-          "wrong_guesses": [],
-          "solved": false,
-          "solver": null,
-          "guessers": {}
-        }
-      ],
-      "current_word": 5,
-      "word_posted_at": "2026-11-29T21:40:00Z",
-      "scores": {
-        "925667633": 5,
-        "927087872": 5
-      }
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -330,9 +203,9 @@
     },
     "927087872": {
       "name": "Allie Siblock",
-      "games": 4,
-      "wins": 1,
-      "points": 80,
+      "games": 5,
+      "wins": 2,
+      "points": 100,
       "by_type": {
         "spy": {
           "games": 1,
@@ -353,6 +226,11 @@
           "games": 1,
           "wins": 0,
           "points": 10
+        },
+        "hangman": {
+          "games": 1,
+          "wins": 1,
+          "points": 20
         }
       }
     },
@@ -421,9 +299,9 @@
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 2,
-      "wins": 0,
-      "points": 80,
+      "games": 3,
+      "wins": 1,
+      "points": 100,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -443,6 +321,11 @@
         },
         "battleship": {
           "points": 45
+        },
+        "hangman": {
+          "games": 1,
+          "wins": 1,
+          "points": 20
         }
       }
     },
@@ -586,8 +469,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T21:40:00Z",
+  "last_game_completed_at": "2026-11-29T23:40:00Z",
+  "last_checked_at": "2026-11-29T23:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -645,6 +528,16 @@
       "type": "would_you_rather",
       "result": "cancelled — 2/4 min players (Susan Achal, Jack Menna)",
       "completed_at": "2026-11-28T13:40:00Z"
+    },
+    {
+      "round": 8,
+      "type": "hangman",
+      "result": "All 5 words timed out; Jack Menna & Allie Siblock co-win with 20 each (5 + 15 winner bonus); Rachel Meighan guessed but unregistered, 0",
+      "final_scores": {
+        "925667633": 20,
+        "927087872": 20
+      },
+      "completed_at": "2026-11-29T23:40:00Z"
     }
   ]
 }
