@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 8,
     "status": "active",
-    "phase": "word_4",
-    "phase_started_at": "2026-11-29T19:40:00Z",
-    "phase_deadline": "2026-11-29T21:10:00Z",
+    "phase": "word_5",
+    "phase_started_at": "2026-11-29T21:40:00Z",
+    "phase_deadline": "2026-11-29T23:10:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -116,11 +116,22 @@
         {
           "word": "CURLING",
           "category": "Sports",
-          "guessed_letters": [],
-          "wrong_guesses": [],
+          "guessed_letters": [
+            "B"
+          ],
+          "wrong_guesses": [
+            "B"
+          ],
           "solved": false,
           "solver": null,
-          "guessers": {}
+          "guessers": {
+            "B": {
+              "user_id": "927087872",
+              "name": "Allie Siblock",
+              "correct": false
+            }
+          },
+          "timed_out": true
         },
         {
           "word": "GHOSTBUSTERS",
@@ -132,8 +143,8 @@
           "guessers": {}
         }
       ],
-      "current_word": 4,
-      "word_posted_at": "2026-11-29T19:40:00Z",
+      "current_word": 5,
+      "word_posted_at": "2026-11-29T21:40:00Z",
       "scores": {
         "925667633": 5,
         "927087872": 5
@@ -576,7 +587,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T19:40:00Z",
+  "last_checked_at": "2026-11-29T21:40:00Z",
   "round_history": [
     {
       "round": 3,
