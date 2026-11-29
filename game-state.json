@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 8,
     "status": "active",
-    "phase": "word_3",
-    "phase_started_at": "2026-11-29T17:40:00Z",
-    "phase_deadline": "2026-11-29T19:10:00Z",
+    "phase": "word_4",
+    "phase_started_at": "2026-11-29T19:40:00Z",
+    "phase_deadline": "2026-11-29T21:10:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -90,11 +90,28 @@
         {
           "word": "PORTUGAL",
           "category": "Countries",
-          "guessed_letters": [],
-          "wrong_guesses": [],
+          "guessed_letters": [
+            "A",
+            "C"
+          ],
+          "wrong_guesses": [
+            "C"
+          ],
           "solved": false,
           "solver": null,
-          "guessers": {}
+          "guessers": {
+            "A": {
+              "user_id": "927087872",
+              "name": "Allie Siblock",
+              "correct": true
+            },
+            "C": {
+              "user_id": "875533728",
+              "name": "Rachel Meighan",
+              "correct": false
+            }
+          },
+          "timed_out": true
         },
         {
           "word": "CURLING",
@@ -115,10 +132,11 @@
           "guessers": {}
         }
       ],
-      "current_word": 3,
-      "word_posted_at": "2026-11-29T17:40:00Z",
+      "current_word": 4,
+      "word_posted_at": "2026-11-29T19:40:00Z",
       "scores": {
-        "925667633": 5
+        "925667633": 5,
+        "927087872": 5
       }
     }
   },
@@ -448,10 +466,10 @@
       "name": "Mayar Nestoruk",
       "games": 1,
       "wins": 0,
-      "points": 80,
+      "points": 90,
       "by_type": {
         "battleship": {
-          "points": 5
+          "points": 15
         },
         "solo": {
           "played": 4,
@@ -558,7 +576,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T17:40:00Z",
+  "last_checked_at": "2026-11-29T19:40:00Z",
   "round_history": [
     {
       "round": 3,
