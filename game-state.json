@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 8,
     "status": "active",
-    "phase": "word_1",
-    "phase_started_at": "2026-11-29T13:40:00Z",
-    "phase_deadline": "2026-11-29T15:10:00Z",
+    "phase": "word_2",
+    "phase_started_at": "2026-11-29T15:40:00Z",
+    "phase_deadline": "2026-11-29T17:10:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -58,7 +58,8 @@
           "wrong_guesses": [],
           "solved": false,
           "solver": null,
-          "guessers": {}
+          "guessers": {},
+          "timed_out": true
         },
         {
           "word": "KANGAROO",
@@ -97,8 +98,8 @@
           "guessers": {}
         }
       ],
-      "current_word": 1,
-      "word_posted_at": "2026-11-29T13:40:00Z",
+      "current_word": 2,
+      "word_posted_at": "2026-11-29T15:40:00Z",
       "scores": {}
     }
   },
@@ -218,7 +219,7 @@
       "name": "Theresa Boyd",
       "games": 5,
       "wins": 3,
-      "points": 280,
+      "points": 315,
       "by_type": {
         "spy": {
           "games": 1,
@@ -252,7 +253,7 @@
           "points": 110
         },
         "battleship": {
-          "points": 15
+          "points": 50
         }
       }
     },
@@ -311,7 +312,7 @@
       "name": "Pascal Vanderwalt",
       "games": 2,
       "wins": 0,
-      "points": 150,
+      "points": 180,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -334,7 +335,7 @@
           "points": 20
         },
         "battleship": {
-          "points": 45
+          "points": 75
         }
       }
     },
@@ -538,7 +539,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T13:40:00Z",
+  "last_checked_at": "2026-11-29T15:40:00Z",
   "round_history": [
     {
       "round": 3,
