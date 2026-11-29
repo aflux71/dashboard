@@ -26,10 +26,10 @@
   "current_game": {
     "type": "hangman",
     "round_number": 8,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-11-28T17:39:00Z",
-    "phase_deadline": "2026-11-29T05:39:00Z",
+    "status": "active",
+    "phase": "word_1",
+    "phase_started_at": "2026-11-29T13:40:00Z",
+    "phase_deadline": "2026-11-29T15:10:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -49,7 +49,57 @@
           "name": "Robert Achal",
           "at": "2026-11-28T17:58:31Z"
         }
-      ]
+      ],
+      "words": [
+        {
+          "word": "LASAGNA",
+          "category": "Food",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "guessers": {}
+        },
+        {
+          "word": "KANGAROO",
+          "category": "Animals",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "guessers": {}
+        },
+        {
+          "word": "PORTUGAL",
+          "category": "Countries",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "guessers": {}
+        },
+        {
+          "word": "CURLING",
+          "category": "Sports",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "guessers": {}
+        },
+        {
+          "word": "GHOSTBUSTERS",
+          "category": "Movies",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "guessers": {}
+        }
+      ],
+      "current_word": 1,
+      "word_posted_at": "2026-11-29T13:40:00Z",
+      "scores": {}
     }
   },
   "players": {
@@ -450,7 +500,13 @@
       "dilemmas_used": []
     },
     "hangman": {
-      "words_used": []
+      "words_used": [
+        "LASAGNA",
+        "KANGAROO",
+        "PORTUGAL",
+        "CURLING",
+        "GHOSTBUSTERS"
+      ]
     },
     "brain_teaser": {
       "teasers_used": [
@@ -482,7 +538,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-28T13:40:00Z",
-  "last_checked_at": "2026-11-29T01:40:00Z",
+  "last_checked_at": "2026-11-29T13:40:00Z",
   "round_history": [
     {
       "round": 3,
