@@ -327,7 +327,7 @@
       "name": "Jack Menna",
       "games": 3,
       "wins": 1,
-      "points": 100,
+      "points": 110,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -346,7 +346,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 45
+          "points": 55
         },
         "hangman": {
           "games": 1,
@@ -531,7 +531,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-11-30T17:40:00Z",
+  "last_checked_at": "2026-11-30T19:40:00Z",
   "round_history": [
     {
       "round": 3,
