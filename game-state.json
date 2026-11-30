@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 0,
+    "rotation_index": 1,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "spy",
+    "round_number": 9,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-11-30T13:40:00Z",
+    "phase_deadline": "2026-12-01T01:40:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -470,7 +479,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-11-30T01:38:00Z",
+  "last_checked_at": "2026-11-30T13:40:00Z",
   "round_history": [
     {
       "round": 3,
