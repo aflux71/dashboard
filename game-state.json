@@ -27,9 +27,9 @@
     "type": "spy",
     "round_number": 9,
     "status": "active",
-    "phase": "clue_1",
-    "phase_started_at": "2026-12-01T01:40:00Z",
-    "phase_deadline": "2026-12-01T21:40:00Z",
+    "phase": "clue_2",
+    "phase_started_at": "2026-12-01T15:40:00Z",
+    "phase_deadline": "2026-12-01T23:40:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -55,12 +55,18 @@
       "civilian_word": "Interview",
       "spy_word": "Audition",
       "clues": {
-        "clue_1": {},
+        "clue_1": {
+          "925667633": "Business",
+          "930774040": "People",
+          "926364682": "Presentation",
+          "875533728": "evaluation"
+        },
         "clue_2": {}
       },
       "votes": {},
       "skipped": {},
-      "clue_1_extended": "No clues by overnight deadline (09:40Z); extended to 21:40Z with a reminder"
+      "clue_1_extended": "No clues by overnight deadline (09:40Z); extended to 21:40Z with a reminder",
+      "clue_1_note": "Jack's earlier '440am is crazy' / '1 vs 1' msgs were chatter (Store Wars), not clues"
     }
   },
   "players": {
@@ -185,7 +191,7 @@
       "name": "Theresa Boyd",
       "games": 5,
       "wins": 3,
-      "points": 330,
+      "points": 340,
       "by_type": {
         "spy": {
           "games": 1,
@@ -219,7 +225,7 @@
           "points": 110
         },
         "battleship": {
-          "points": 60
+          "points": 70
         }
       }
     },
@@ -283,7 +289,7 @@
       "name": "Pascal Vanderwalt",
       "games": 2,
       "wins": 0,
-      "points": 205,
+      "points": 220,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -306,7 +312,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 85
+          "points": 100
         }
       }
     },
@@ -492,7 +498,8 @@
         "What word is spelled incorrectly in every single dictionary?",
         "A lavender patch doubles in size every day and covers the whole field in 30 days. On which day was it half covered?",
         "The more I dry, the wetter I get. What am I?",
-        "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?"
+        "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?",
+        "What comes once in a minute, twice in a moment, but never in a thousand years?"
       ]
     }
   },
@@ -507,16 +514,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 6,
-    "last_posted_at": "2026-11-30T15:40:00Z",
-    "active": null
+    "count": 7,
+    "last_posted_at": "2026-12-01T15:40:00Z",
+    "active": {
+      "number": 7,
+      "category": "Riddle",
+      "question": "What comes once in a minute, twice in a moment, but never in a thousand years?",
+      "answer": "The letter M",
+      "accepted_answers": [
+        "m",
+        "the letter m",
+        "letter m",
+        "an m"
+      ],
+      "explanation": "MiNute has one M, MoMent has two, and 'a thousand years' has none.",
+      "posted_at": "2026-12-01T15:40:00Z",
+      "deadline": "2026-12-01T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-12-01T13:39:00Z",
+  "last_checked_at": "2026-12-01T15:40:00Z",
   "round_history": [
     {
       "round": 3,
