@@ -27,9 +27,9 @@
     "type": "spy",
     "round_number": 9,
     "status": "active",
-    "phase": "clue_2",
-    "phase_started_at": "2026-12-01T15:40:00Z",
-    "phase_deadline": "2026-12-01T23:40:00Z",
+    "phase": "voting",
+    "phase_started_at": "2026-12-01T17:40:00Z",
+    "phase_deadline": "2026-12-02T01:40:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -61,7 +61,12 @@
           "926364682": "Presentation",
           "875533728": "evaluation"
         },
-        "clue_2": {}
+        "clue_2": {
+          "925667633": "Performance",
+          "930774040": "Questions",
+          "926364682": "Gig",
+          "875533728": "job"
+        }
       },
       "votes": {},
       "skipped": {},
@@ -411,10 +416,10 @@
       "name": "Mayar Nestoruk",
       "games": 1,
       "wins": 0,
-      "points": 90,
+      "points": 115,
       "by_type": {
         "battleship": {
-          "points": 15
+          "points": 40
         },
         "solo": {
           "played": 4,
@@ -530,7 +535,36 @@
       "explanation": "MiNute has one M, MoMent has two, and 'a thousand years' has none.",
       "posted_at": "2026-12-01T15:40:00Z",
       "deadline": "2026-12-01T21:40:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "the letter m",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "Letter M",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "875533728": {
+          "name": "Rachel Meighan",
+          "answer": "letter m",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "letter m",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -538,7 +572,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-12-01T15:40:00Z",
+  "last_checked_at": "2026-12-01T17:40:00Z",
   "round_history": [
     {
       "round": 3,
