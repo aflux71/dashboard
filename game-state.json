@@ -68,7 +68,11 @@
           "875533728": "job"
         }
       },
-      "votes": {},
+      "votes": {
+        "875533728": "926364682",
+        "930774040": "926364682",
+        "925667633": "926364682"
+      },
       "skipped": {},
       "clue_1_extended": "No clues by overnight deadline (09:40Z); extended to 21:40Z with a reminder",
       "clue_1_note": "Jack's earlier '440am is crazy' / '1 vs 1' msgs were chatter (Store Wars), not clues"
@@ -294,7 +298,7 @@
       "name": "Pascal Vanderwalt",
       "games": 2,
       "wins": 0,
-      "points": 220,
+      "points": 225,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -313,8 +317,8 @@
           "points": 25
         },
         "solo": {
-          "played": 6,
-          "points": 30
+          "played": 7,
+          "points": 35
         },
         "battleship": {
           "points": 100
@@ -325,7 +329,7 @@
       "name": "Susan Achal",
       "games": 3,
       "wins": 0,
-      "points": 120,
+      "points": 150,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -338,7 +342,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 60
+          "points": 90
         },
         "brain_teaser": {
           "answered": 2,
@@ -572,7 +576,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-12-01T17:40:00Z",
+  "last_checked_at": "2026-12-01T19:40:00Z",
   "round_history": [
     {
       "round": 3,
