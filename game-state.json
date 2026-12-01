@@ -29,7 +29,7 @@
     "status": "active",
     "phase": "clue_1",
     "phase_started_at": "2026-12-01T01:40:00Z",
-    "phase_deadline": "2026-12-01T09:40:00Z",
+    "phase_deadline": "2026-12-01T21:40:00Z",
     "registered_players": [
       {
         "user_id": "925667633",
@@ -59,7 +59,8 @@
         "clue_2": {}
       },
       "votes": {},
-      "skipped": {}
+      "skipped": {},
+      "clue_1_extended": "No clues by overnight deadline (09:40Z); extended to 21:40Z with a reminder"
     }
   },
   "players": {
@@ -345,7 +346,7 @@
       "name": "Jack Menna",
       "games": 3,
       "wins": 1,
-      "points": 120,
+      "points": 155,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -364,7 +365,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 55
+          "points": 90
         },
         "hangman": {
           "games": 1,
@@ -515,7 +516,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-12-01T01:40:00Z",
+  "last_checked_at": "2026-12-01T13:39:00Z",
   "round_history": [
     {
       "round": 3,
