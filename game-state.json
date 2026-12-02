@@ -415,6 +415,17 @@
           "points": 45
         }
       }
+    },
+    "923481438": {
+      "name": "Irving Mendoza",
+      "games": 0,
+      "wins": 0,
+      "points": 10,
+      "by_type": {
+        "battleship": {
+          "points": 10
+        }
+      }
     }
   },
   "used_assets": {
@@ -547,7 +558,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T17:40:00Z",
+  "last_checked_at": "2026-12-02T19:40:00Z",
   "round_history": [
     {
       "round": 3,
