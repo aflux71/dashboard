@@ -262,7 +262,7 @@
       "name": "Pascal Vanderwalt",
       "games": 3,
       "wins": 1,
-      "points": 260,
+      "points": 280,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -281,8 +281,8 @@
           "points": 25
         },
         "solo": {
-          "played": 7,
-          "points": 35
+          "played": 11,
+          "points": 55
         },
         "battleship": {
           "points": 105
@@ -330,7 +330,7 @@
       "name": "Jack Menna",
       "games": 4,
       "wins": 2,
-      "points": 190,
+      "points": 210,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -360,6 +360,10 @@
           "games": 1,
           "wins": 1,
           "points": 15
+        },
+        "solo": {
+          "played": 4,
+          "points": 20
         }
       }
     },
@@ -522,7 +526,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T21:40:00Z",
+  "last_checked_at": "2026-12-02T23:40:00Z",
   "round_history": [
     {
       "round": 3,
