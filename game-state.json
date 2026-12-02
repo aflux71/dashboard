@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 8,
+  "total_rounds_played": 9,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,61 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "spy",
-    "round_number": 9,
-    "status": "active",
-    "phase": "voting",
-    "phase_started_at": "2026-12-01T17:40:00Z",
-    "phase_deadline": "2026-12-02T01:40:00Z",
-    "registered_players": [
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      },
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "875533728",
-        "name": "Rachel Meighan"
-      },
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      }
-    ],
-    "game_data": {
-      "game_type_name": "Who is the Spy",
-      "spy_user_id": "926364682",
-      "spy_name": "Theresa Boyd",
-      "civilian_word": "Interview",
-      "spy_word": "Audition",
-      "clues": {
-        "clue_1": {
-          "925667633": "Business",
-          "930774040": "People",
-          "926364682": "Presentation",
-          "875533728": "evaluation"
-        },
-        "clue_2": {
-          "925667633": "Performance",
-          "930774040": "Questions",
-          "926364682": "Gig",
-          "875533728": "job"
-        }
-      },
-      "votes": {
-        "875533728": "926364682",
-        "930774040": "926364682",
-        "925667633": "926364682"
-      },
-      "skipped": {},
-      "clue_1_extended": "No clues by overnight deadline (09:40Z); extended to 21:40Z with a reminder",
-      "clue_1_note": "Jack's earlier '440am is crazy' / '1 vs 1' msgs were chatter (Store Wars), not clues"
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -127,14 +73,14 @@
   "leaderboard": {
     "875533728": {
       "name": "Rachel Meighan",
-      "games": 2,
-      "wins": 2,
-      "points": 85,
+      "games": 3,
+      "wins": 3,
+      "points": 100,
       "by_type": {
         "spy": {
-          "games": 1,
-          "wins": 1,
-          "points": 20
+          "games": 2,
+          "wins": 2,
+          "points": 35
         },
         "emoji_pictionary": {
           "games": 1,
@@ -198,12 +144,12 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 5,
+      "games": 6,
       "wins": 3,
       "points": 345,
       "by_type": {
         "spy": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
           "points": 0
         },
@@ -296,9 +242,9 @@
     },
     "930774040": {
       "name": "Pascal Vanderwalt",
-      "games": 2,
-      "wins": 0,
-      "points": 235,
+      "games": 3,
+      "wins": 1,
+      "points": 250,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -322,6 +268,11 @@
         },
         "battleship": {
           "points": 100
+        },
+        "spy": {
+          "games": 1,
+          "wins": 1,
+          "points": 15
         }
       }
     },
@@ -359,9 +310,9 @@
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 3,
-      "wins": 1,
-      "points": 160,
+      "games": 4,
+      "wins": 2,
+      "points": 175,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -386,6 +337,11 @@
           "games": 1,
           "wins": 1,
           "points": 20
+        },
+        "spy": {
+          "games": 1,
+          "wins": 1,
+          "points": 15
         }
       }
     },
@@ -449,6 +405,10 @@
         [
           "Coffee",
           "Tea"
+        ],
+        [
+          "Interview",
+          "Audition"
         ]
       ]
     },
@@ -531,8 +491,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-11-29T23:40:00Z",
-  "last_checked_at": "2026-12-01T23:40:00Z",
+  "last_game_completed_at": "2026-12-02T01:40:00Z",
+  "last_checked_at": "2026-12-02T01:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -600,6 +560,18 @@
         "927087872": 20
       },
       "completed_at": "2026-11-29T23:40:00Z"
+    },
+    {
+      "round": 9,
+      "type": "spy",
+      "result": "Spy Theresa Boyd caught 3-0 (Theresa didn't vote); Rachel, Pascal, Jack +15 each. Words: Interview / Audition",
+      "final_scores": {
+        "875533728": 15,
+        "930774040": 15,
+        "925667633": 15,
+        "926364682": 0
+      },
+      "completed_at": "2026-12-02T01:40:00Z"
     }
   ]
 }
