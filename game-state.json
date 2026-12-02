@@ -164,7 +164,7 @@
       "name": "Theresa Boyd",
       "games": 6,
       "wins": 3,
-      "points": 375,
+      "points": 385,
       "by_type": {
         "spy": {
           "games": 2,
@@ -182,10 +182,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 3,
-          "correct": 3,
-          "firsts": 1,
-          "points": 20
+          "answered": 4,
+          "correct": 4,
+          "firsts": 2,
+          "points": 30
         },
         "emoji_pictionary": {
           "games": 1,
@@ -262,7 +262,7 @@
       "name": "Pascal Vanderwalt",
       "games": 3,
       "wins": 1,
-      "points": 255,
+      "points": 260,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -270,10 +270,10 @@
           "points": 35
         },
         "brain_teaser": {
-          "answered": 5,
-          "correct": 5,
+          "answered": 6,
+          "correct": 6,
           "firsts": 3,
-          "points": 40
+          "points": 45
         },
         "emoji_pictionary": {
           "games": 1,
@@ -298,7 +298,7 @@
       "name": "Susan Achal",
       "games": 3,
       "wins": 0,
-      "points": 180,
+      "points": 185,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -314,10 +314,10 @@
           "points": 120
         },
         "brain_teaser": {
-          "answered": 2,
-          "correct": 2,
+          "answered": 3,
+          "correct": 3,
           "firsts": 0,
-          "points": 10
+          "points": 15
         },
         "price_is_right": {
           "games": 1,
@@ -515,50 +515,14 @@
     "answer_hours": 6,
     "count": 8,
     "last_posted_at": "2026-12-02T15:40:00Z",
-    "active": {
-      "number": 8,
-      "category": "Quick Math",
-      "question": "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
-      "answer": "$24",
-      "accepted_answers": [
-        "24",
-        "$24",
-        "24 dollars"
-      ],
-      "explanation": "Two bundles (6 sachets, $20) plus one single ($4) = $24 — cheaper than any other mix.",
-      "posted_at": "2026-12-02T15:40:00Z",
-      "deadline": "2026-12-02T21:40:00Z",
-      "answers": {
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "$24",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "930774040": {
-          "name": "Pascal Vanderwalt",
-          "answer": "$24",
-          "correct": true,
-          "first": false,
-          "points": 5
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "$24",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T19:40:00Z",
+  "last_checked_at": "2026-12-02T21:40:00Z",
   "round_history": [
     {
       "round": 3,
