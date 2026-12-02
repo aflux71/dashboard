@@ -30,7 +30,16 @@
     "phase": "registration",
     "phase_started_at": "2026-12-02T13:40:00Z",
     "phase_deadline": "2026-12-03T01:40:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "930774040",
+        "name": "Pascal Vanderwalt"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -155,7 +164,7 @@
       "name": "Theresa Boyd",
       "games": 6,
       "wins": 3,
-      "points": 345,
+      "points": 375,
       "by_type": {
         "spy": {
           "games": 2,
@@ -189,7 +198,7 @@
           "points": 110
         },
         "battleship": {
-          "points": 70
+          "points": 100
         }
       }
     },
@@ -253,7 +262,7 @@
       "name": "Pascal Vanderwalt",
       "games": 3,
       "wins": 1,
-      "points": 250,
+      "points": 255,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -276,7 +285,7 @@
           "points": 35
         },
         "battleship": {
-          "points": 100
+          "points": 105
         },
         "spy": {
           "games": 1,
@@ -321,7 +330,7 @@
       "name": "Jack Menna",
       "games": 4,
       "wins": 2,
-      "points": 175,
+      "points": 190,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -340,7 +349,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 90
+          "points": 105
         },
         "hangman": {
           "games": 1,
@@ -477,7 +486,8 @@
         "A lavender patch doubles in size every day and covers the whole field in 30 days. On which day was it half covered?",
         "The more I dry, the wetter I get. What am I?",
         "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?",
-        "What comes once in a minute, twice in a moment, but never in a thousand years?"
+        "What comes once in a minute, twice in a moment, but never in a thousand years?",
+        "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?"
       ]
     }
   },
@@ -492,16 +502,30 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 7,
-    "last_posted_at": "2026-12-01T15:40:00Z",
-    "active": null
+    "count": 8,
+    "last_posted_at": "2026-12-02T15:40:00Z",
+    "active": {
+      "number": 8,
+      "category": "Quick Math",
+      "question": "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
+      "answer": "$24",
+      "accepted_answers": [
+        "24",
+        "$24",
+        "24 dollars"
+      ],
+      "explanation": "Two bundles (6 sachets, $20) plus one single ($4) = $24 — cheaper than any other mix.",
+      "posted_at": "2026-12-02T15:40:00Z",
+      "deadline": "2026-12-02T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T13:40:00Z",
+  "last_checked_at": "2026-12-02T15:40:00Z",
   "round_history": [
     {
       "round": 3,
