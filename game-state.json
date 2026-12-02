@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 1,
+    "rotation_index": 2,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "trivia",
+    "round_number": 10,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-02T13:40:00Z",
+    "phase_deadline": "2026-12-03T01:40:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -376,14 +385,14 @@
       "name": "Mayar Nestoruk",
       "games": 1,
       "wins": 0,
-      "points": 115,
+      "points": 135,
       "by_type": {
         "battleship": {
           "points": 40
         },
         "solo": {
-          "played": 4,
-          "points": 20
+          "played": 8,
+          "points": 40
         },
         "brain_teaser": {
           "answered": 2,
@@ -492,7 +501,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T01:40:00Z",
+  "last_checked_at": "2026-12-02T13:40:00Z",
   "round_history": [
     {
       "round": 3,
