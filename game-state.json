@@ -298,7 +298,7 @@
       "name": "Susan Achal",
       "games": 3,
       "wins": 0,
-      "points": 150,
+      "points": 180,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -311,7 +311,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 90
+          "points": 120
         },
         "brain_teaser": {
           "answered": 2,
@@ -517,7 +517,29 @@
       "explanation": "Two bundles (6 sachets, $20) plus one single ($4) = $24 — cheaper than any other mix.",
       "posted_at": "2026-12-02T15:40:00Z",
       "deadline": "2026-12-02T21:40:00Z",
-      "answers": {}
+      "answers": {
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "$24",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "$24",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "931318108": {
+          "name": "Susan Achal",
+          "answer": "$24",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -525,7 +547,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T15:40:00Z",
+  "last_checked_at": "2026-12-02T17:40:00Z",
   "round_history": [
     {
       "round": 3,
