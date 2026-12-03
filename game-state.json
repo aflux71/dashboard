@@ -27,9 +27,9 @@
     "type": "trivia",
     "round_number": 10,
     "status": "active",
-    "phase": "question_4",
-    "phase_started_at": "2026-12-03T17:40:00Z",
-    "phase_deadline": "2026-12-03T19:40:00Z",
+    "phase": "question_5",
+    "phase_started_at": "2026-12-03T19:40:00Z",
+    "phase_deadline": "2026-12-03T21:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -42,10 +42,14 @@
       {
         "user_id": "925667633",
         "name": "Jack Menna"
+      },
+      {
+        "user_id": "931318108",
+        "name": "Susan Achal"
       }
     ],
     "game_data": {
-      "current_question": 4,
+      "current_question": 5,
       "answers": {
         "question_1": {
           "926364682": {
@@ -87,12 +91,43 @@
             "first": true,
             "points": 15
           }
+        },
+        "question_4": {
+          "926364682": {
+            "name": "Theresa Boyd",
+            "answer": "Mint family",
+            "correct": true,
+            "first": true,
+            "points": 15
+          },
+          "925667633": {
+            "name": "Jack Menna",
+            "answer": "Mint",
+            "correct": true,
+            "first": false,
+            "points": 10
+          },
+          "931318108": {
+            "name": "Susan Achal",
+            "answer": "Mint",
+            "correct": true,
+            "first": false,
+            "points": 10
+          },
+          "930774040": {
+            "name": "Pascal Vanderwalt",
+            "answer": "Mint family",
+            "correct": true,
+            "first": false,
+            "points": 10
+          }
         }
       },
       "scores": {
-        "926364682": 30,
-        "930774040": 0,
-        "925667633": 25
+        "926364682": 45,
+        "930774040": 10,
+        "925667633": 35,
+        "931318108": 10
       }
     },
     "questions": [
@@ -404,7 +439,7 @@
       "name": "Susan Achal",
       "games": 3,
       "wins": 0,
-      "points": 185,
+      "points": 215,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -417,7 +452,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 120
+          "points": 150
         },
         "brain_teaser": {
           "answered": 3,
@@ -665,7 +700,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-03T17:40:00Z",
+  "last_checked_at": "2026-12-03T19:40:00Z",
   "round_history": [
     {
       "round": 3,
