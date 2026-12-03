@@ -26,10 +26,10 @@
   "current_game": {
     "type": "trivia",
     "round_number": 10,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-02T13:40:00Z",
-    "phase_deadline": "2026-12-03T01:40:00Z",
+    "status": "active",
+    "phase": "question_1",
+    "phase_started_at": "2026-12-03T01:40:10Z",
+    "phase_deadline": "2026-12-03T09:40:10Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -40,7 +40,63 @@
         "name": "Pascal Vanderwalt"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "current_question": 1,
+      "answers": {},
+      "scores": {}
+    },
+    "questions": [
+      {
+        "question": "How many hearts does an octopus have?",
+        "answer": "3",
+        "accepted": [
+          "3",
+          "three"
+        ],
+        "category": "Science",
+        "points": 10
+      },
+      {
+        "question": "What is the capital city of Australia?",
+        "answer": "Canberra",
+        "accepted": [
+          "canberra"
+        ],
+        "category": "Geography",
+        "points": 10
+      },
+      {
+        "question": "In the board game Monopoly, what colour are the two most expensive properties (Boardwalk and Park Place)?",
+        "answer": "Dark blue",
+        "accepted": [
+          "blue",
+          "dark blue",
+          "navy"
+        ],
+        "category": "Pop Culture",
+        "points": 10
+      },
+      {
+        "question": "Lavender belongs to which plant family — the same family as basil and rosemary?",
+        "answer": "The mint family (Lamiaceae)",
+        "accepted": [
+          "mint",
+          "lamiaceae",
+          "mint family"
+        ],
+        "category": "Farm & Garden",
+        "points": 10
+      },
+      {
+        "question": "What year did the Titanic sink?",
+        "answer": "1912",
+        "accepted": [
+          "1912"
+        ],
+        "category": "History",
+        "points": 10
+      }
+    ]
   },
   "players": {
     "878083896": {
@@ -453,6 +509,13 @@
           "What is the hardest natural substance on Earth?",
           "What spice gives curry its yellow color?",
           "How many bones does an adult human body have?"
+        ],
+        [
+          "How many hearts does an octopus have?",
+          "What is the capital city of Australia?",
+          "In the board game Monopoly, what colour are the two most expensive properties (Boardwalk and Park Place)?",
+          "Lavender belongs to which plant family — the same family as basil and rosemary?",
+          "What year did the Titanic sink?"
         ]
       ]
     },
@@ -526,7 +589,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-02T23:40:00Z",
+  "last_checked_at": "2026-12-03T01:40:10Z",
   "round_history": [
     {
       "round": 3,
