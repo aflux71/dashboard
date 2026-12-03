@@ -27,9 +27,9 @@
     "type": "trivia",
     "round_number": 10,
     "status": "active",
-    "phase": "question_2",
-    "phase_started_at": "2026-12-03T13:40:00Z",
-    "phase_deadline": "2026-12-03T15:40:00Z",
+    "phase": "question_3",
+    "phase_started_at": "2026-12-03T15:40:00Z",
+    "phase_deadline": "2026-12-03T17:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -38,10 +38,14 @@
       {
         "user_id": "930774040",
         "name": "Pascal Vanderwalt"
+      },
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
       }
     ],
     "game_data": {
-      "current_question": 2,
+      "current_question": 3,
       "answers": {
         "question_1": {
           "926364682": {
@@ -58,11 +62,28 @@
             "first": false,
             "points": 0
           }
+        },
+        "question_2": {
+          "926364682": {
+            "name": "Theresa Boyd",
+            "answer": "Canberra",
+            "correct": true,
+            "first": true,
+            "points": 15
+          },
+          "925667633": {
+            "name": "Jack Menna",
+            "answer": "Canberra",
+            "correct": true,
+            "first": false,
+            "points": 10
+          }
         }
       },
       "scores": {
-        "926364682": 15,
-        "930774040": 0
+        "926364682": 30,
+        "930774040": 0,
+        "925667633": 10
       }
     },
     "questions": [
@@ -240,7 +261,7 @@
       "name": "Theresa Boyd",
       "games": 6,
       "wins": 3,
-      "points": 385,
+      "points": 390,
       "by_type": {
         "spy": {
           "games": 2,
@@ -274,7 +295,7 @@
           "points": 110
         },
         "battleship": {
-          "points": 100
+          "points": 105
         }
       }
     },
@@ -474,10 +495,10 @@
       "name": "Mayar Nestoruk",
       "games": 1,
       "wins": 0,
-      "points": 135,
+      "points": 140,
       "by_type": {
         "battleship": {
-          "points": 40
+          "points": 45
         },
         "solo": {
           "played": 8,
@@ -585,7 +606,8 @@
         "The more I dry, the wetter I get. What am I?",
         "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?",
         "What comes once in a minute, twice in a moment, but never in a thousand years?",
-        "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?"
+        "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
+        "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?"
       ]
     }
   },
@@ -600,16 +622,33 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 8,
-    "last_posted_at": "2026-12-02T15:40:00Z",
-    "active": null
+    "count": 9,
+    "last_posted_at": "2026-12-03T15:40:00Z",
+    "active": {
+      "number": 9,
+      "category": "Logic",
+      "question": "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?",
+      "answer": "There were only 3 people: a grandmother, her daughter, and her granddaughter",
+      "accepted_answers": [
+        "grandmother",
+        "grandma",
+        "three generations",
+        "3 generations",
+        "3 people",
+        "three people"
+      ],
+      "explanation": "The middle woman is both a mother and a daughter, so 3 people cover 2 mothers and 2 daughters.",
+      "posted_at": "2026-12-03T15:40:00Z",
+      "deadline": "2026-12-03T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-03T13:40:00Z",
+  "last_checked_at": "2026-12-03T15:40:00Z",
   "round_history": [
     {
       "round": 3,
