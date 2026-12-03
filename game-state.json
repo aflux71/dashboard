@@ -27,9 +27,9 @@
     "type": "trivia",
     "round_number": 10,
     "status": "active",
-    "phase": "question_1",
-    "phase_started_at": "2026-12-03T01:40:10Z",
-    "phase_deadline": "2026-12-03T09:40:10Z",
+    "phase": "question_2",
+    "phase_started_at": "2026-12-03T13:40:00Z",
+    "phase_deadline": "2026-12-03T15:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -41,9 +41,29 @@
       }
     ],
     "game_data": {
-      "current_question": 1,
-      "answers": {},
-      "scores": {}
+      "current_question": 2,
+      "answers": {
+        "question_1": {
+          "926364682": {
+            "name": "Theresa Boyd",
+            "answer": "3",
+            "correct": true,
+            "first": true,
+            "points": 15
+          },
+          "930774040": {
+            "name": "Pascal Vanderwalt",
+            "answer": "1",
+            "correct": false,
+            "first": false,
+            "points": 0
+          }
+        }
+      },
+      "scores": {
+        "926364682": 15,
+        "930774040": 0
+      }
     },
     "questions": [
       {
@@ -386,7 +406,7 @@
       "name": "Jack Menna",
       "games": 4,
       "wins": 2,
-      "points": 210,
+      "points": 260,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -405,7 +425,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 105
+          "points": 135
         },
         "hangman": {
           "games": 1,
@@ -418,8 +438,8 @@
           "points": 15
         },
         "solo": {
-          "played": 4,
-          "points": 20
+          "played": 8,
+          "points": 40
         }
       }
     },
@@ -589,7 +609,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-03T01:40:10Z",
+  "last_checked_at": "2026-12-03T13:40:00Z",
   "round_history": [
     {
       "round": 3,
