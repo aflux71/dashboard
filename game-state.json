@@ -27,9 +27,9 @@
     "type": "trivia",
     "round_number": 10,
     "status": "active",
-    "phase": "question_3",
-    "phase_started_at": "2026-12-03T15:40:00Z",
-    "phase_deadline": "2026-12-03T17:40:00Z",
+    "phase": "question_4",
+    "phase_started_at": "2026-12-03T17:40:00Z",
+    "phase_deadline": "2026-12-03T19:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -45,7 +45,7 @@
       }
     ],
     "game_data": {
-      "current_question": 3,
+      "current_question": 4,
       "answers": {
         "question_1": {
           "926364682": {
@@ -78,12 +78,21 @@
             "first": false,
             "points": 10
           }
+        },
+        "question_3": {
+          "925667633": {
+            "name": "Jack Menna",
+            "answer": "Dark blue",
+            "correct": true,
+            "first": true,
+            "points": 15
+          }
         }
       },
       "scores": {
         "926364682": 30,
         "930774040": 0,
-        "925667633": 10
+        "925667633": 25
       }
     },
     "questions": [
@@ -359,7 +368,7 @@
       "name": "Pascal Vanderwalt",
       "games": 3,
       "wins": 1,
-      "points": 280,
+      "points": 290,
       "by_type": {
         "trivia": {
           "games": 1,
@@ -382,7 +391,7 @@
           "points": 55
         },
         "battleship": {
-          "points": 105
+          "points": 115
         },
         "spy": {
           "games": 1,
@@ -640,7 +649,15 @@
       "explanation": "The middle woman is both a mother and a daughter, so 3 people cover 2 mothers and 2 daughters.",
       "posted_at": "2026-12-03T15:40:00Z",
       "deadline": "2026-12-03T21:40:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "it was a grandmother, mother and a daughter",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -648,7 +665,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-02T01:40:00Z",
-  "last_checked_at": "2026-12-03T15:40:00Z",
+  "last_checked_at": "2026-12-03T17:40:00Z",
   "round_history": [
     {
       "round": 3,
