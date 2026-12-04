@@ -30,7 +30,28 @@
     "phase": "registration",
     "phase_started_at": "2026-12-04T13:40:00Z",
     "phase_deadline": "2026-12-05T01:40:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "937475665",
+        "name": "Jessica Heisler"
+      },
+      {
+        "user_id": "930774040",
+        "name": "Pascal Vanderwalt"
+      },
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "878083896",
+        "name": "Tracy Kent"
+      },
+      {
+        "user_id": "931318108",
+        "name": "Susan Achal"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -253,7 +274,7 @@
       "name": "Pascal Vanderwalt",
       "games": 4,
       "wins": 1,
-      "points": 315,
+      "points": 325,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -276,7 +297,7 @@
           "points": 55
         },
         "battleship": {
-          "points": 115
+          "points": 125
         },
         "spy": {
           "games": 1,
@@ -289,7 +310,7 @@
       "name": "Susan Achal",
       "games": 4,
       "wins": 0,
-      "points": 240,
+      "points": 265,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -302,7 +323,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 150
+          "points": 155
         },
         "brain_teaser": {
           "answered": 3,
@@ -314,6 +335,10 @@
           "games": 1,
           "wins": 0,
           "points": 5
+        },
+        "solo": {
+          "played": 5,
+          "points": 20
         }
       }
     },
@@ -512,7 +537,8 @@
         "Mary's father has five daughters: Nana, Nene, Nini and Nono. What is the name of the fifth daughter?",
         "What comes once in a minute, twice in a moment, but never in a thousand years?",
         "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
-        "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?"
+        "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?",
+        "Forward I am heavy, but backward I am not. What am I?"
       ]
     }
   },
@@ -527,16 +553,30 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 9,
-    "last_posted_at": "2026-12-03T15:40:00Z",
-    "active": null
+    "count": 10,
+    "last_posted_at": "2026-12-04T15:39:00Z",
+    "active": {
+      "number": 10,
+      "category": "Word Puzzle",
+      "question": "Forward I am heavy, but backward I am not. What am I?",
+      "answer": "Ton",
+      "accepted_answers": [
+        "ton",
+        "a ton",
+        "tons"
+      ],
+      "explanation": "Spelled backward, TON becomes NOT.",
+      "posted_at": "2026-12-04T15:39:00Z",
+      "deadline": "2026-12-04T21:39:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-04T13:40:00Z",
+  "last_checked_at": "2026-12-04T15:39:00Z",
   "round_history": [
     {
       "round": 3,
