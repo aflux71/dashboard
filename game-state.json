@@ -278,7 +278,7 @@
       "name": "Pascal Vanderwalt",
       "games": 4,
       "wins": 1,
-      "points": 325,
+      "points": 345,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -297,8 +297,8 @@
           "points": 25
         },
         "solo": {
-          "played": 11,
-          "points": 55
+          "played": 15,
+          "points": 75
         },
         "battleship": {
           "points": 125
@@ -566,7 +566,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-04T21:39:00Z",
+  "last_checked_at": "2026-12-04T23:39:00Z",
   "round_history": [
     {
       "round": 3,
