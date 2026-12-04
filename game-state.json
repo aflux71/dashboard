@@ -180,7 +180,7 @@
       "name": "Theresa Boyd",
       "games": 7,
       "wins": 4,
-      "points": 465,
+      "points": 475,
       "by_type": {
         "spy": {
           "games": 2,
@@ -198,10 +198,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 4,
-          "correct": 4,
-          "firsts": 2,
-          "points": 30
+          "answered": 5,
+          "correct": 5,
+          "firsts": 3,
+          "points": 40
         },
         "emoji_pictionary": {
           "games": 1,
@@ -286,7 +286,7 @@
           "points": 50
         },
         "brain_teaser": {
-          "answered": 7,
+          "answered": 8,
           "correct": 7,
           "firsts": 4,
           "points": 55
@@ -314,7 +314,7 @@
       "name": "Susan Achal",
       "games": 4,
       "wins": 0,
-      "points": 265,
+      "points": 270,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -330,10 +330,10 @@
           "points": 155
         },
         "brain_teaser": {
-          "answered": 3,
-          "correct": 3,
+          "answered": 4,
+          "correct": 4,
           "firsts": 0,
-          "points": 15
+          "points": 20
         },
         "price_is_right": {
           "games": 1,
@@ -350,7 +350,7 @@
       "name": "Jack Menna",
       "games": 5,
       "wins": 2,
-      "points": 325,
+      "points": 330,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -358,10 +358,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 4,
-          "correct": 4,
+          "answered": 5,
+          "correct": 5,
           "firsts": 3,
-          "points": 35
+          "points": 40
         },
         "emoji_pictionary": {
           "games": 1,
@@ -489,7 +489,7 @@
           "How many hearts does an octopus have?",
           "What is the capital city of Australia?",
           "In the board game Monopoly, what colour are the two most expensive properties (Boardwalk and Park Place)?",
-          "Lavender belongs to which plant family — the same family as basil and rosemary?",
+          "Lavender belongs to which plant family \u2014 the same family as basil and rosemary?",
           "What year did the Titanic sink?"
         ]
       ]
@@ -559,57 +559,14 @@
     "answer_hours": 6,
     "count": 10,
     "last_posted_at": "2026-12-04T15:39:00Z",
-    "active": {
-      "number": 10,
-      "category": "Word Puzzle",
-      "question": "Forward I am heavy, but backward I am not. What am I?",
-      "answer": "Ton",
-      "accepted_answers": [
-        "ton",
-        "a ton",
-        "tons"
-      ],
-      "explanation": "Spelled backward, TON becomes NOT.",
-      "posted_at": "2026-12-04T15:39:00Z",
-      "deadline": "2026-12-04T21:39:00Z",
-      "answers": {
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "Ton",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "930774040": {
-          "name": "Pascal Vanderwalt",
-          "answer": "a hammer",
-          "correct": false,
-          "first": false,
-          "points": 0
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "Ton",
-          "correct": true,
-          "first": false,
-          "points": 5
-        },
-        "925667633": {
-          "name": "Jack Menna",
-          "answer": "ton",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-04T19:38:00Z",
+  "last_checked_at": "2026-12-04T21:39:00Z",
   "round_history": [
     {
       "round": 3,
@@ -632,7 +589,7 @@
     {
       "round": 4,
       "type": "two_truths",
-      "result": "cancelled — 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
+      "result": "cancelled \u2014 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
       "completed_at": "2026-11-23T13:40:00Z"
     },
     {
@@ -665,7 +622,7 @@
     {
       "round": 7,
       "type": "would_you_rather",
-      "result": "cancelled — 2/4 min players (Susan Achal, Jack Menna)",
+      "result": "cancelled \u2014 2/4 min players (Susan Achal, Jack Menna)",
       "completed_at": "2026-11-28T13:40:00Z"
     },
     {
