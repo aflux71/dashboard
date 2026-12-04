@@ -50,6 +50,10 @@
       {
         "user_id": "931318108",
         "name": "Susan Achal"
+      },
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
       }
     ],
     "game_data": {}
@@ -568,7 +572,36 @@
       "explanation": "Spelled backward, TON becomes NOT.",
       "posted_at": "2026-12-04T15:39:00Z",
       "deadline": "2026-12-04T21:39:00Z",
-      "answers": {}
+      "answers": {
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "Ton",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "a hammer",
+          "correct": false,
+          "first": false,
+          "points": 0
+        },
+        "931318108": {
+          "name": "Susan Achal",
+          "answer": "Ton",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "ton",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -576,7 +609,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-04T15:39:00Z",
+  "last_checked_at": "2026-12-04T17:38:00Z",
   "round_history": [
     {
       "round": 3,
