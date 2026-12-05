@@ -27,9 +27,9 @@
     "type": "word_chain",
     "round_number": 11,
     "status": "active",
-    "phase": "play_1",
-    "phase_started_at": "2026-12-05T01:40:00Z",
-    "phase_deadline": "2026-12-06T01:40:00Z",
+    "phase": "play_2",
+    "phase_started_at": "2026-12-05T23:40:00Z",
+    "phase_deadline": "2026-12-06T23:40:00Z",
     "registered_players": [
       {
         "user_id": "937475665",
@@ -97,14 +97,22 @@
         {
           "word": "Elephant",
           "by": "937475665"
+        },
+        {
+          "word": "Tiger",
+          "by": "926364682"
+        },
+        {
+          "word": "Ray",
+          "by": "930774040"
         }
       ],
-      "lap": 1,
-      "turn_index": 4,
-      "current_player": "926364682",
-      "turn_started_at": "2026-12-05T21:40:00Z",
-      "turn_deadline": "2026-12-05T23:40:00Z",
-      "required_letter": "T",
+      "lap": 2,
+      "turn_index": 0,
+      "current_player": "878083896",
+      "turn_started_at": "2026-12-05T23:40:00Z",
+      "turn_deadline": "2026-12-06T01:40:00Z",
+      "required_letter": "Y",
       "strikes": {},
       "skips": {
         "931318108": 1,
@@ -112,7 +120,9 @@
       },
       "scores": {
         "878083896": 10,
-        "937475665": 10
+        "937475665": 10,
+        "926364682": 10,
+        "930774040": 10
       },
       "note": "Runs missed 01:40-13:40Z; Susan never pinged, so her turn restarted at 13:40Z instead of skipping."
     }
@@ -626,7 +636,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-05T21:39:00Z",
+  "last_checked_at": "2026-12-05T23:40:00Z",
   "round_history": [
     {
       "round": 3,
