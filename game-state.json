@@ -26,10 +26,10 @@
   "current_game": {
     "type": "word_chain",
     "round_number": 11,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-04T13:40:00Z",
-    "phase_deadline": "2026-12-05T01:40:00Z",
+    "status": "active",
+    "phase": "play_1",
+    "phase_started_at": "2026-12-05T01:40:00Z",
+    "phase_deadline": "2026-12-05T13:40:00Z",
     "registered_players": [
       {
         "user_id": "937475665",
@@ -56,7 +56,51 @@
         "name": "Jack Menna"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "theme": "Animals",
+      "seed_word": "Zebra",
+      "player_order": [
+        {
+          "user_id": "878083896",
+          "name": "Tracy Kent"
+        },
+        {
+          "user_id": "937475665",
+          "name": "Jessica Heisler"
+        },
+        {
+          "user_id": "931318108",
+          "name": "Susan Achal"
+        },
+        {
+          "user_id": "925667633",
+          "name": "Jack Menna"
+        },
+        {
+          "user_id": "926364682",
+          "name": "Theresa Boyd"
+        },
+        {
+          "user_id": "930774040",
+          "name": "Pascal Vanderwalt"
+        }
+      ],
+      "chain": [
+        {
+          "word": "Zebra",
+          "by": "seed"
+        }
+      ],
+      "lap": 1,
+      "turn_index": 0,
+      "current_player": "878083896",
+      "turn_started_at": "2026-12-05T01:40:00Z",
+      "turn_deadline": "2026-12-05T03:40:00Z",
+      "required_letter": "A",
+      "strikes": {},
+      "skips": {},
+      "scores": {}
+    }
   },
   "players": {
     "878083896": {
@@ -496,7 +540,8 @@
     },
     "word_chain": {
       "themes": [
-        "Food & Drink"
+        "Food & Drink",
+        "Animals"
       ]
     },
     "two_truths": {
@@ -566,7 +611,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-04T23:39:00Z",
+  "last_checked_at": "2026-12-05T01:40:00Z",
   "round_history": [
     {
       "round": 3,
