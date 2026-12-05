@@ -100,13 +100,15 @@
         }
       ],
       "lap": 1,
-      "turn_index": 2,
-      "current_player": "931318108",
-      "turn_started_at": "2026-12-05T13:40:00Z",
-      "turn_deadline": "2026-12-05T15:40:00Z",
+      "turn_index": 3,
+      "current_player": "925667633",
+      "turn_started_at": "2026-12-05T17:40:00Z",
+      "turn_deadline": "2026-12-05T19:40:00Z",
       "required_letter": "T",
       "strikes": {},
-      "skips": {},
+      "skips": {
+        "931318108": 1
+      },
       "scores": {
         "878083896": 10,
         "937475665": 10
@@ -545,7 +547,7 @@
           "How many hearts does an octopus have?",
           "What is the capital city of Australia?",
           "In the board game Monopoly, what colour are the two most expensive properties (Boardwalk and Park Place)?",
-          "Lavender belongs to which plant family \u2014 the same family as basil and rosemary?",
+          "Lavender belongs to which plant family — the same family as basil and rosemary?",
           "What year did the Titanic sink?"
         ]
       ]
@@ -623,7 +625,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-05T15:39:00Z",
+  "last_checked_at": "2026-12-05T17:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -646,7 +648,7 @@
     {
       "round": 4,
       "type": "two_truths",
-      "result": "cancelled \u2014 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
+      "result": "cancelled — 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
       "completed_at": "2026-11-23T13:40:00Z"
     },
     {
@@ -679,7 +681,7 @@
     {
       "round": 7,
       "type": "would_you_rather",
-      "result": "cancelled \u2014 2/4 min players (Susan Achal, Jack Menna)",
+      "result": "cancelled — 2/4 min players (Susan Achal, Jack Menna)",
       "completed_at": "2026-11-28T13:40:00Z"
     },
     {
