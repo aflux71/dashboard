@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 10,
+  "total_rounds_played": 11,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,117 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "word_chain",
-    "round_number": 11,
-    "status": "active",
-    "phase": "play_2",
-    "phase_started_at": "2026-12-05T23:40:00Z",
-    "phase_deadline": "2026-12-06T23:40:00Z",
-    "registered_players": [
-      {
-        "user_id": "937475665",
-        "name": "Jessica Heisler"
-      },
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      },
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "878083896",
-        "name": "Tracy Kent"
-      },
-      {
-        "user_id": "931318108",
-        "name": "Susan Achal"
-      },
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      }
-    ],
-    "game_data": {
-      "theme": "Animals",
-      "seed_word": "Zebra",
-      "player_order": [
-        {
-          "user_id": "878083896",
-          "name": "Tracy Kent"
-        },
-        {
-          "user_id": "937475665",
-          "name": "Jessica Heisler"
-        },
-        {
-          "user_id": "931318108",
-          "name": "Susan Achal"
-        },
-        {
-          "user_id": "925667633",
-          "name": "Jack Menna"
-        },
-        {
-          "user_id": "926364682",
-          "name": "Theresa Boyd"
-        },
-        {
-          "user_id": "930774040",
-          "name": "Pascal Vanderwalt"
-        }
-      ],
-      "chain": [
-        {
-          "word": "Zebra",
-          "by": "seed"
-        },
-        {
-          "word": "Antelope",
-          "by": "878083896"
-        },
-        {
-          "word": "Elephant",
-          "by": "937475665"
-        },
-        {
-          "word": "Tiger",
-          "by": "926364682"
-        },
-        {
-          "word": "Ray",
-          "by": "930774040"
-        },
-        {
-          "word": "Yak",
-          "by": "878083896"
-        },
-        {
-          "word": "Kangaroo",
-          "by": "937475665"
-        }
-      ],
-      "lap": 2,
-      "turn_index": 3,
-      "current_player": "925667633",
-      "turn_started_at": "2026-12-06T13:40:00Z",
-      "turn_deadline": "2026-12-06T15:40:00Z",
-      "required_letter": "O",
-      "strikes": {},
-      "skips": {
-        "931318108": 2,
-        "925667633": 1
-      },
-      "scores": {
-        "878083896": 20,
-        "937475665": 20,
-        "926364682": 10,
-        "930774040": 10
-      }
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -207,9 +97,9 @@
     },
     "878083896": {
       "name": "Tracy Kent",
-      "games": 3,
-      "wins": 1,
-      "points": 110,
+      "games": 4,
+      "wins": 2,
+      "points": 155,
       "by_type": {
         "spy": {
           "games": 1,
@@ -222,9 +112,9 @@
           "points": 60
         },
         "word_chain": {
-          "games": 1,
-          "wins": 1,
-          "points": 45
+          "games": 2,
+          "wins": 2,
+          "points": 90
         },
         "brain_teaser": {
           "answered": 1,
@@ -254,9 +144,9 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 7,
-      "wins": 4,
-      "points": 475,
+      "games": 8,
+      "wins": 5,
+      "points": 520,
       "by_type": {
         "spy": {
           "games": 2,
@@ -269,9 +159,9 @@
           "points": 150
         },
         "word_chain": {
-          "games": 1,
-          "wins": 1,
-          "points": 45
+          "games": 2,
+          "wins": 2,
+          "points": 90
         },
         "brain_teaser": {
           "answered": 5,
@@ -296,9 +186,9 @@
     },
     "937475665": {
       "name": "Jessica Heisler",
-      "games": 3,
-      "wins": 0,
-      "points": 65,
+      "games": 4,
+      "wins": 1,
+      "points": 110,
       "by_type": {
         "spy": {
           "games": 1,
@@ -314,6 +204,11 @@
           "games": 1,
           "wins": 0,
           "points": 20
+        },
+        "word_chain": {
+          "games": 1,
+          "wins": 1,
+          "points": 45
         }
       }
     },
@@ -352,9 +247,9 @@
     },
     "930774040": {
       "name": "Pascal Vanderwalt",
-      "games": 4,
-      "wins": 1,
-      "points": 350,
+      "games": 5,
+      "wins": 2,
+      "points": 405,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -377,18 +272,23 @@
           "points": 75
         },
         "battleship": {
-          "points": 130
+          "points": 140
         },
         "spy": {
           "games": 1,
           "wins": 1,
           "points": 15
+        },
+        "word_chain": {
+          "games": 1,
+          "wins": 1,
+          "points": 45
         }
       }
     },
     "931318108": {
       "name": "Susan Achal",
-      "games": 4,
+      "games": 5,
       "wins": 0,
       "points": 270,
       "by_type": {
@@ -419,14 +319,19 @@
         "solo": {
           "played": 5,
           "points": 20
+        },
+        "word_chain": {
+          "games": 1,
+          "wins": 0,
+          "points": 0
         }
       }
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 5,
+      "games": 6,
       "wins": 2,
-      "points": 330,
+      "points": 360,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -445,7 +350,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 140
+          "points": 145
         },
         "hangman": {
           "games": 1,
@@ -458,8 +363,13 @@
           "points": 15
         },
         "solo": {
-          "played": 13,
-          "points": 60
+          "played": 17,
+          "points": 80
+        },
+        "word_chain": {
+          "games": 1,
+          "wins": 0,
+          "points": 5
         }
       }
     },
@@ -642,8 +552,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-06T13:40:00Z",
+  "last_game_completed_at": "2026-12-06T15:40:00Z",
+  "last_checked_at": "2026-12-06T15:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -735,6 +645,33 @@
         "930774040": 15
       },
       "completed_at": "2026-12-03T21:40:00Z"
+    },
+    {
+      "round": 11,
+      "type": "word_chain",
+      "theme": "Animals",
+      "chain": [
+        "Zebra",
+        "Antelope",
+        "Elephant",
+        "Tiger",
+        "Ray",
+        "Yak",
+        "Kangaroo",
+        "Okapi",
+        "Iguana",
+        "Addax"
+      ],
+      "result": "4-way tie: Tracy, Jessica, Theresa, Pascal 45 each (2 words + most-words +15 + longest streak +10); Jack 5 (1 word, 1 skip); Susan 0 (2 skips, floored at 0)",
+      "final_scores": {
+        "878083896": 45,
+        "937475665": 45,
+        "926364682": 45,
+        "930774040": 45,
+        "925667633": 5,
+        "931318108": 0
+      },
+      "completed_at": "2026-12-06T15:40:00Z"
     }
   ]
 }
