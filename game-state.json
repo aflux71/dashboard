@@ -105,22 +105,30 @@
         {
           "word": "Ray",
           "by": "930774040"
+        },
+        {
+          "word": "Yak",
+          "by": "878083896"
+        },
+        {
+          "word": "Kangaroo",
+          "by": "937475665"
         }
       ],
       "lap": 2,
-      "turn_index": 0,
-      "current_player": "878083896",
-      "turn_started_at": "2026-12-05T23:40:00Z",
-      "turn_deadline": "2026-12-06T01:40:00Z",
-      "required_letter": "Y",
+      "turn_index": 2,
+      "current_player": "931318108",
+      "turn_started_at": "2026-12-06T01:40:00Z",
+      "turn_deadline": "2026-12-06T03:40:00Z",
+      "required_letter": "O",
       "strikes": {},
       "skips": {
         "931318108": 1,
         "925667633": 1
       },
       "scores": {
-        "878083896": 10,
-        "937475665": 10,
+        "878083896": 20,
+        "937475665": 20,
         "926364682": 10,
         "930774040": 10
       },
@@ -636,7 +644,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-05T23:40:00Z",
+  "last_checked_at": "2026-12-06T01:40:00Z",
   "round_history": [
     {
       "round": 3,
