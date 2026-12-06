@@ -146,7 +146,7 @@
       "name": "Theresa Boyd",
       "games": 8,
       "wins": 5,
-      "points": 520,
+      "points": 538,
       "by_type": {
         "spy": {
           "games": 2,
@@ -181,6 +181,10 @@
         },
         "battleship": {
           "points": 105
+        },
+        "solo": {
+          "played": 4,
+          "points": 18
         }
       }
     },
@@ -553,7 +557,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-06T15:40:00Z",
-  "last_checked_at": "2026-12-06T17:38:00Z",
+  "last_checked_at": "2026-12-06T19:38:00Z",
   "round_history": [
     {
       "round": 3,
