@@ -116,14 +116,14 @@
         }
       ],
       "lap": 2,
-      "turn_index": 2,
-      "current_player": "931318108",
-      "turn_started_at": "2026-12-06T01:40:00Z",
-      "turn_deadline": "2026-12-06T03:40:00Z",
+      "turn_index": 3,
+      "current_player": "925667633",
+      "turn_started_at": "2026-12-06T13:40:00Z",
+      "turn_deadline": "2026-12-06T15:40:00Z",
       "required_letter": "O",
       "strikes": {},
       "skips": {
-        "931318108": 1,
+        "931318108": 2,
         "925667633": 1
       },
       "scores": {
@@ -131,8 +131,7 @@
         "937475665": 20,
         "926364682": 10,
         "930774040": 10
-      },
-      "note": "Runs missed 01:40-13:40Z; Susan never pinged, so her turn restarted at 13:40Z instead of skipping."
+      }
     }
   },
   "players": {
@@ -644,7 +643,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-03T21:40:00Z",
-  "last_checked_at": "2026-12-06T01:40:00Z",
+  "last_checked_at": "2026-12-06T13:40:00Z",
   "round_history": [
     {
       "round": 3,
