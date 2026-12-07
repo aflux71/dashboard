@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 11,
+  "total_rounds_played": 12,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,21 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "two_truths",
-    "round_number": 12,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-06T21:38:00Z",
-    "phase_deadline": "2026-12-07T09:38:00Z",
-    "registered_players": [
-      {
-        "user_id": "878083896",
-        "name": "Tracy Kent"
-      }
-    ],
-    "game_data": {}
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -349,7 +335,7 @@
       "name": "Jack Menna",
       "games": 6,
       "wins": 2,
-      "points": 360,
+      "points": 410,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -368,7 +354,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 145
+          "points": 175
         },
         "hangman": {
           "games": 1,
@@ -381,8 +367,8 @@
           "points": 15
         },
         "solo": {
-          "played": 17,
-          "points": 80
+          "played": 22,
+          "points": 100
         },
         "word_chain": {
           "games": 1,
@@ -570,8 +556,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-06T15:40:00Z",
-  "last_checked_at": "2026-12-07T01:38:00Z",
+  "last_game_completed_at": "2026-12-07T13:40:00Z",
+  "last_checked_at": "2026-12-07T13:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -690,6 +676,12 @@
         "931318108": 0
       },
       "completed_at": "2026-12-06T15:40:00Z"
+    },
+    {
+      "round": 12,
+      "type": "two_truths",
+      "result": "cancelled — 2/4 min players (Tracy Kent, Pascal Vanderwalt)",
+      "completed_at": "2026-12-07T13:40:00Z"
     }
   ]
 }
