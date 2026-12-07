@@ -172,7 +172,7 @@
       "name": "Theresa Boyd",
       "games": 8,
       "wins": 5,
-      "points": 557,
+      "points": 567,
       "by_type": {
         "spy": {
           "games": 2,
@@ -190,10 +190,10 @@
           "points": 90
         },
         "brain_teaser": {
-          "answered": 5,
-          "correct": 5,
-          "firsts": 3,
-          "points": 40
+          "answered": 6,
+          "correct": 6,
+          "firsts": 4,
+          "points": 50
         },
         "emoji_pictionary": {
           "games": 1,
@@ -320,7 +320,7 @@
       "name": "Susan Achal",
       "games": 5,
       "wins": 0,
-      "points": 315,
+      "points": 320,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -336,10 +336,10 @@
           "points": 180
         },
         "brain_teaser": {
-          "answered": 4,
-          "correct": 4,
+          "answered": 5,
+          "correct": 5,
           "firsts": 0,
-          "points": 20
+          "points": 25
         },
         "price_is_right": {
           "games": 1,
@@ -577,44 +577,14 @@
     "answer_hours": 6,
     "count": 11,
     "last_posted_at": "2026-12-07T15:39:00Z",
-    "active": {
-      "number": 11,
-      "category": "Logic",
-      "question": "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
-      "answer": "11 seconds",
-      "accepted_answers": [
-        "11",
-        "11 seconds",
-        "eleven",
-        "eleven seconds"
-      ],
-      "explanation": "6 chimes have 5 gaps (1 second each); 12 chimes have 11 gaps.",
-      "posted_at": "2026-12-07T15:39:00Z",
-      "deadline": "2026-12-07T21:39:00Z",
-      "answers": {
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "11 seconds",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "11 seconds",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-07T19:40:00Z",
+  "last_checked_at": "2026-12-07T21:39:00Z",
   "round_history": [
     {
       "round": 3,
