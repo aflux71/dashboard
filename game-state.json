@@ -46,6 +46,10 @@
       {
         "user_id": "925667633",
         "name": "Jack Menna"
+      },
+      {
+        "user_id": "931318108",
+        "name": "Susan Achal"
       }
     ],
     "game_data": {}
@@ -320,7 +324,7 @@
       "name": "Susan Achal",
       "games": 5,
       "wins": 0,
-      "points": 320,
+      "points": 325,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -333,7 +337,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 180
+          "points": 185
         },
         "brain_teaser": {
           "answered": 5,
@@ -584,7 +588,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-07T21:39:00Z",
+  "last_checked_at": "2026-12-07T23:38:00Z",
   "round_history": [
     {
       "round": 3,
