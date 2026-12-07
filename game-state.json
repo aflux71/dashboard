@@ -253,7 +253,7 @@
       "name": "Pascal Vanderwalt",
       "games": 5,
       "wins": 2,
-      "points": 405,
+      "points": 425,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -276,7 +276,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 140
+          "points": 160
         },
         "spy": {
           "games": 1,
@@ -294,7 +294,7 @@
       "name": "Susan Achal",
       "games": 5,
       "wins": 0,
-      "points": 270,
+      "points": 295,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -307,7 +307,7 @@
           "points": 30
         },
         "battleship": {
-          "points": 155
+          "points": 180
         },
         "brain_teaser": {
           "answered": 4,
@@ -533,7 +533,8 @@
         "What comes once in a minute, twice in a moment, but never in a thousand years?",
         "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
         "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?",
-        "Forward I am heavy, but backward I am not. What am I?"
+        "Forward I am heavy, but backward I am not. What am I?",
+        "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?"
       ]
     }
   },
@@ -548,16 +549,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 10,
-    "last_posted_at": "2026-12-04T15:39:00Z",
-    "active": null
+    "count": 11,
+    "last_posted_at": "2026-12-07T15:39:00Z",
+    "active": {
+      "number": 11,
+      "category": "Logic",
+      "question": "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
+      "answer": "11 seconds",
+      "accepted_answers": [
+        "11",
+        "11 seconds",
+        "eleven",
+        "eleven seconds"
+      ],
+      "explanation": "6 chimes have 5 gaps (1 second each); 12 chimes have 11 gaps.",
+      "posted_at": "2026-12-07T15:39:00Z",
+      "deadline": "2026-12-07T21:39:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-07T13:40:00Z",
+  "last_checked_at": "2026-12-07T15:39:00Z",
   "round_history": [
     {
       "round": 3,
