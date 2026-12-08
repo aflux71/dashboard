@@ -27,9 +27,9 @@
     "type": "emoji_pictionary",
     "round_number": 13,
     "status": "active",
-    "phase": "draw_3",
-    "phase_started_at": "2026-12-08T17:38:00Z",
-    "phase_deadline": "2026-12-08T19:38:00Z",
+    "phase": "draw_4",
+    "phase_started_at": "2026-12-08T19:40:00Z",
+    "phase_deadline": "2026-12-08T21:40:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -53,7 +53,7 @@
       }
     ],
     "game_data": {
-      "artist_post_deadline": "2026-12-08T18:38:00Z",
+      "artist_post_deadline": "2026-12-08T20:40:00Z",
       "rounds": [
         {
           "round": 1,
@@ -110,7 +110,8 @@
           ],
           "clue": null,
           "guesses": {},
-          "status": "active"
+          "status": "skipped",
+          "note": "artist did not post within 1 hour"
         },
         {
           "round": 4,
@@ -126,7 +127,7 @@
           ],
           "clue": null,
           "guesses": {},
-          "status": "pending"
+          "status": "active"
         },
         {
           "round": 5,
@@ -414,7 +415,7 @@
       "name": "Susan Achal",
       "games": 5,
       "wins": 0,
-      "points": 325,
+      "points": 345,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -441,8 +442,8 @@
           "points": 5
         },
         "solo": {
-          "played": 10,
-          "points": 40
+          "played": 14,
+          "points": 60
         },
         "word_chain": {
           "games": 1,
@@ -528,14 +529,14 @@
       "name": "Mayar Nestoruk",
       "games": 1,
       "wins": 0,
-      "points": 140,
+      "points": 155,
       "by_type": {
         "battleship": {
           "points": 45
         },
         "solo": {
-          "played": 8,
-          "points": 40
+          "played": 11,
+          "points": 55
         },
         "brain_teaser": {
           "answered": 2,
@@ -719,7 +720,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T17:38:00Z",
+  "last_checked_at": "2026-12-08T19:40:00Z",
   "round_history": [
     {
       "round": 3,
