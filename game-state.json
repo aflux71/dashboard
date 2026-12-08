@@ -27,9 +27,9 @@
     "type": "emoji_pictionary",
     "round_number": 13,
     "status": "active",
-    "phase": "draw_4",
-    "phase_started_at": "2026-12-08T19:40:00Z",
-    "phase_deadline": "2026-12-08T21:40:00Z",
+    "phase": "draw_5",
+    "phase_started_at": "2026-12-08T21:40:00Z",
+    "phase_deadline": "2026-12-08T23:40:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -53,7 +53,7 @@
       }
     ],
     "game_data": {
-      "artist_post_deadline": "2026-12-08T20:40:00Z",
+      "artist_post_deadline": "2026-12-08T22:40:00Z",
       "rounds": [
         {
           "round": 1,
@@ -125,9 +125,32 @@
             "iss",
             "international space station"
           ],
-          "clue": null,
-          "guesses": {},
-          "status": "active"
+          "clue": "🪐🌎🛰️🔭⛽",
+          "guesses": {
+            "931318108": {
+              "name": "Susan Achal",
+              "guess": "international space station",
+              "correct": true,
+              "first": true,
+              "points": 15
+            },
+            "930774040": {
+              "name": "Pascal Vanderwalt",
+              "guess": "Kennedy Space Center / Orbital Propellant Depot / oil reservoir on Jupiter",
+              "correct": false,
+              "first": false,
+              "points": 0
+            },
+            "926364682": {
+              "name": "Theresa Boyd",
+              "guess": "Smithsonian Air and Space Museum / The Louvre",
+              "correct": false,
+              "first": false,
+              "points": 0
+            }
+          },
+          "status": "done",
+          "artist_points": 10
         },
         {
           "round": 5,
@@ -140,7 +163,7 @@
           ],
           "clue": null,
           "guesses": {},
-          "status": "pending"
+          "status": "active"
         }
       ]
     }
@@ -374,7 +397,7 @@
       "name": "Pascal Vanderwalt",
       "games": 5,
       "wins": 2,
-      "points": 440,
+      "points": 450,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -382,10 +405,10 @@
           "points": 50
         },
         "brain_teaser": {
-          "answered": 8,
-          "correct": 7,
-          "firsts": 4,
-          "points": 55
+          "answered": 9,
+          "correct": 8,
+          "firsts": 5,
+          "points": 65
         },
         "emoji_pictionary": {
           "games": 1,
@@ -415,7 +438,7 @@
       "name": "Susan Achal",
       "games": 5,
       "wins": 0,
-      "points": 345,
+      "points": 350,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -431,10 +454,10 @@
           "points": 185
         },
         "brain_teaser": {
-          "answered": 5,
-          "correct": 5,
+          "answered": 6,
+          "correct": 6,
           "firsts": 0,
-          "points": 25
+          "points": 30
         },
         "price_is_right": {
           "games": 1,
@@ -456,7 +479,7 @@
       "name": "Jack Menna",
       "games": 6,
       "wins": 2,
-      "points": 490,
+      "points": 495,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -464,10 +487,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 5,
-          "correct": 5,
+          "answered": 6,
+          "correct": 6,
           "firsts": 3,
-          "points": 40
+          "points": 45
         },
         "emoji_pictionary": {
           "games": 1,
@@ -678,49 +701,14 @@
     "answer_hours": 6,
     "count": 12,
     "last_posted_at": "2026-12-08T15:40:00Z",
-    "active": {
-      "number": 12,
-      "category": "Riddle",
-      "question": "I have a neck but no head, and I wear a cap. What am I?",
-      "answer": "A bottle",
-      "accepted_answers": [
-        "bottle",
-        "a bottle"
-      ],
-      "explanation": "A bottle has a neck and wears a cap, but has no head.",
-      "posted_at": "2026-12-08T15:40:00Z",
-      "deadline": "2026-12-08T21:40:00Z",
-      "answers": {
-        "930774040": {
-          "name": "Pascal Vanderwalt",
-          "answer": "a bottle",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "925667633": {
-          "name": "Jack Menna",
-          "answer": "bottle",
-          "correct": true,
-          "first": false,
-          "points": 5
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "Bottle",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T19:40:00Z",
+  "last_checked_at": "2026-12-08T21:40:00Z",
   "round_history": [
     {
       "round": 3,
