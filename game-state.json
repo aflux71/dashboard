@@ -27,9 +27,9 @@
     "type": "emoji_pictionary",
     "round_number": 13,
     "status": "active",
-    "phase": "draw_1",
-    "phase_started_at": "2026-12-08T13:40:00Z",
-    "phase_deadline": "2026-12-08T15:40:00Z",
+    "phase": "draw_2",
+    "phase_started_at": "2026-12-08T15:40:00Z",
+    "phase_deadline": "2026-12-08T17:40:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -53,7 +53,7 @@
       }
     ],
     "game_data": {
-      "artist_post_deadline": "2026-12-08T14:40:00Z",
+      "artist_post_deadline": "2026-12-08T16:40:00Z",
       "rounds": [
         {
           "round": 1,
@@ -64,9 +64,18 @@
           "accepted_answers": [
             "titanic"
           ],
-          "clue": null,
-          "guesses": {},
-          "status": "active"
+          "clue": "🚢😔🪦❤️",
+          "guesses": {
+            "926364682": {
+              "name": "Theresa Boyd",
+              "guess": "Titanic",
+              "correct": true,
+              "first": true,
+              "points": 15
+            }
+          },
+          "status": "done",
+          "artist_points": 10
         },
         {
           "round": 2,
@@ -79,7 +88,7 @@
           ],
           "clue": null,
           "guesses": {},
-          "status": "pending"
+          "status": "active"
         },
         {
           "round": 3,
@@ -355,7 +364,7 @@
       "name": "Pascal Vanderwalt",
       "games": 5,
       "wins": 2,
-      "points": 435,
+      "points": 440,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -378,7 +387,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 170
+          "points": 175
         },
         "spy": {
           "games": 1,
@@ -641,7 +650,8 @@
         "At the farm shop, a single lavender sachet costs $4 and a bundle of 3 sachets costs $10. What is the least you can pay for exactly 7 sachets?",
         "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?",
         "Forward I am heavy, but backward I am not. What am I?",
-        "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?"
+        "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
+        "I have a neck but no head, and I wear a cap. What am I?"
       ]
     }
   },
@@ -656,16 +666,29 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 11,
-    "last_posted_at": "2026-12-07T15:39:00Z",
-    "active": null
+    "count": 12,
+    "last_posted_at": "2026-12-08T15:40:00Z",
+    "active": {
+      "number": 12,
+      "category": "Riddle",
+      "question": "I have a neck but no head, and I wear a cap. What am I?",
+      "answer": "A bottle",
+      "accepted_answers": [
+        "bottle",
+        "a bottle"
+      ],
+      "explanation": "A bottle has a neck and wears a cap, but has no head.",
+      "posted_at": "2026-12-08T15:40:00Z",
+      "deadline": "2026-12-08T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T13:40:00Z",
+  "last_checked_at": "2026-12-08T15:40:00Z",
   "round_history": [
     {
       "round": 3,
