@@ -29,7 +29,7 @@
     "status": "active",
     "phase": "draw_5",
     "phase_started_at": "2026-12-08T21:40:00Z",
-    "phase_deadline": "2026-12-08T23:40:00Z",
+    "phase_deadline": "2026-12-09T01:40:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -161,9 +161,11 @@
           "accepted_answers": [
             "octopus"
           ],
-          "clue": null,
+          "clue": "🌊 8️⃣ 🎓",
           "guesses": {},
-          "status": "active"
+          "status": "active",
+          "note": "Susan DMed clue to bot at 21:57Z (within 1h window); GM posted it in channel at 23:40Z and reopened guessing for 2h",
+          "clue_posted_at": "2026-12-08T23:40:00Z"
         }
       ]
     }
@@ -708,7 +710,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T21:40:00Z",
+  "last_checked_at": "2026-12-08T23:40:00Z",
   "round_history": [
     {
       "round": 3,
