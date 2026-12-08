@@ -26,10 +26,10 @@
   "current_game": {
     "type": "emoji_pictionary",
     "round_number": 13,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-07T17:40:00Z",
-    "phase_deadline": "2026-12-08T05:40:00Z",
+    "status": "active",
+    "phase": "draw_1",
+    "phase_started_at": "2026-12-08T13:40:00Z",
+    "phase_deadline": "2026-12-08T15:40:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -52,7 +52,79 @@
         "name": "Susan Achal"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "artist_post_deadline": "2026-12-08T14:40:00Z",
+      "rounds": [
+        {
+          "round": 1,
+          "artist_id": "930774040",
+          "artist_name": "Pascal Vanderwalt",
+          "category": "Movie",
+          "prompt": "Titanic",
+          "accepted_answers": [
+            "titanic"
+          ],
+          "clue": null,
+          "guesses": {},
+          "status": "active"
+        },
+        {
+          "round": 2,
+          "artist_id": "926364682",
+          "artist_name": "Theresa Boyd",
+          "category": "Song",
+          "prompt": "Jingle Bells",
+          "accepted_answers": [
+            "jingle bells"
+          ],
+          "clue": null,
+          "guesses": {},
+          "status": "pending"
+        },
+        {
+          "round": 3,
+          "artist_id": "938890898",
+          "artist_name": "Sofia Diaz",
+          "category": "Food",
+          "prompt": "Sushi",
+          "accepted_answers": [
+            "sushi"
+          ],
+          "clue": null,
+          "guesses": {},
+          "status": "pending"
+        },
+        {
+          "round": 4,
+          "artist_id": "925667633",
+          "artist_name": "Jack Menna",
+          "category": "Place",
+          "prompt": "Space Station",
+          "accepted_answers": [
+            "space station",
+            "the space station",
+            "iss",
+            "international space station"
+          ],
+          "clue": null,
+          "guesses": {},
+          "status": "pending"
+        },
+        {
+          "round": 5,
+          "artist_id": "931318108",
+          "artist_name": "Susan Achal",
+          "category": "Animal",
+          "prompt": "Octopus",
+          "accepted_answers": [
+            "octopus"
+          ],
+          "clue": null,
+          "guesses": {},
+          "status": "pending"
+        }
+      ]
+    }
   },
   "players": {
     "878083896": {
@@ -283,7 +355,7 @@
       "name": "Pascal Vanderwalt",
       "games": 5,
       "wins": 2,
-      "points": 425,
+      "points": 435,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -306,7 +378,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 160
+          "points": 170
         },
         "spy": {
           "games": 1,
@@ -365,7 +437,7 @@
       "name": "Jack Menna",
       "games": 6,
       "wins": 2,
-      "points": 410,
+      "points": 485,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -384,7 +456,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 175
+          "points": 230
         },
         "hangman": {
           "games": 1,
@@ -397,8 +469,8 @@
           "points": 15
         },
         "solo": {
-          "played": 22,
-          "points": 100
+          "played": 27,
+          "points": 120
         },
         "word_chain": {
           "games": 1,
@@ -528,7 +600,12 @@
         "Finding Nemo",
         "Poutine",
         "Penguin",
-        "Firefighter"
+        "Firefighter",
+        "Titanic",
+        "Jingle Bells",
+        "Sushi",
+        "Space Station",
+        "Octopus"
       ]
     },
     "price_is_right": {
@@ -588,7 +665,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T01:38:00Z",
+  "last_checked_at": "2026-12-08T13:40:00Z",
   "round_history": [
     {
       "round": 3,
