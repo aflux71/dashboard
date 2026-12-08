@@ -27,9 +27,9 @@
     "type": "emoji_pictionary",
     "round_number": 13,
     "status": "active",
-    "phase": "draw_2",
-    "phase_started_at": "2026-12-08T15:40:00Z",
-    "phase_deadline": "2026-12-08T17:40:00Z",
+    "phase": "draw_3",
+    "phase_started_at": "2026-12-08T17:38:00Z",
+    "phase_deadline": "2026-12-08T19:38:00Z",
     "registered_players": [
       {
         "user_id": "930774040",
@@ -53,7 +53,7 @@
       }
     ],
     "game_data": {
-      "artist_post_deadline": "2026-12-08T16:40:00Z",
+      "artist_post_deadline": "2026-12-08T18:38:00Z",
       "rounds": [
         {
           "round": 1,
@@ -86,9 +86,18 @@
           "accepted_answers": [
             "jingle bells"
           ],
-          "clue": null,
-          "guesses": {},
-          "status": "active"
+          "clue": "🔔🎐 🎄",
+          "guesses": {
+            "931318108": {
+              "name": "Susan Achal",
+              "guess": "Jingle Bells",
+              "correct": true,
+              "first": true,
+              "points": 15
+            }
+          },
+          "status": "done",
+          "artist_points": 10
         },
         {
           "round": 3,
@@ -101,7 +110,7 @@
           ],
           "clue": null,
           "guesses": {},
-          "status": "pending"
+          "status": "active"
         },
         {
           "round": 4,
@@ -446,7 +455,7 @@
       "name": "Jack Menna",
       "games": 6,
       "wins": 2,
-      "points": 485,
+      "points": 490,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -465,7 +474,7 @@
           "points": 10
         },
         "battleship": {
-          "points": 230
+          "points": 235
         },
         "hangman": {
           "games": 1,
@@ -680,7 +689,29 @@
       "explanation": "A bottle has a neck and wears a cap, but has no head.",
       "posted_at": "2026-12-08T15:40:00Z",
       "deadline": "2026-12-08T21:40:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "a bottle",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "bottle",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "931318108": {
+          "name": "Susan Achal",
+          "answer": "Bottle",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -688,7 +719,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T15:40:00Z",
+  "last_checked_at": "2026-12-08T17:38:00Z",
   "round_history": [
     {
       "round": 3,
