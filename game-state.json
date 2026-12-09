@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 5,
+    "rotation_index": 6,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "price_is_right",
+    "round_number": 14,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-09T13:40:00Z",
+    "phase_deadline": "2026-12-10T01:40:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -253,7 +262,7 @@
       "name": "Pascal Vanderwalt",
       "games": 6,
       "wins": 2,
-      "points": 460,
+      "points": 520,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -276,7 +285,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 175
+          "points": 235
         },
         "spy": {
           "games": 1,
@@ -335,7 +344,7 @@
       "name": "Jack Menna",
       "games": 7,
       "wins": 2,
-      "points": 520,
+      "points": 530,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -354,7 +363,7 @@
           "points": 35
         },
         "battleship": {
-          "points": 235
+          "points": 245
         },
         "hangman": {
           "games": 1,
@@ -569,7 +578,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-09T01:40:00Z",
+  "last_checked_at": "2026-12-09T13:40:00Z",
   "round_history": [
     {
       "round": 3,
