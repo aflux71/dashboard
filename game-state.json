@@ -30,7 +30,20 @@
     "phase": "registration",
     "phase_started_at": "2026-12-09T13:40:00Z",
     "phase_deadline": "2026-12-10T01:40:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "930774040",
+        "name": "Pascal Vanderwalt"
+      },
+      {
+        "user_id": "898015158",
+        "name": "Mayar Nestoruk"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -554,7 +567,8 @@
         "Two mothers and two daughters went lavender picking. Each of them picked exactly one bundle, yet only 3 bundles were picked in total. How is that possible?",
         "Forward I am heavy, but backward I am not. What am I?",
         "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
-        "I have a neck but no head, and I wear a cap. What am I?"
+        "I have a neck but no head, and I wear a cap. What am I?",
+        "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back)."
       ]
     }
   },
@@ -569,16 +583,32 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 12,
-    "last_posted_at": "2026-12-08T15:40:00Z",
-    "active": null
+    "count": 13,
+    "last_posted_at": "2026-12-09T15:40:00Z",
+    "active": {
+      "number": 13,
+      "category": "Word puzzle",
+      "question": "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back).",
+      "answer": "Bookkeeper",
+      "accepted_answers": [
+        "bookkeeper",
+        "bookkeepers",
+        "bookkeeping",
+        "book keeper",
+        "book-keeper"
+      ],
+      "explanation": "b-OO-KK-EE-per: three double letters back to back (bookkeeping works too).",
+      "posted_at": "2026-12-09T15:40:00Z",
+      "deadline": "2026-12-09T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-09T13:40:00Z",
+  "last_checked_at": "2026-12-09T15:40:00Z",
   "round_history": [
     {
       "round": 3,
