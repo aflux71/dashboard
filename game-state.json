@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 12,
+  "total_rounds_played": 13,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,153 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "emoji_pictionary",
-    "round_number": 13,
-    "status": "active",
-    "phase": "draw_5",
-    "phase_started_at": "2026-12-08T21:40:00Z",
-    "phase_deadline": "2026-12-09T01:40:00Z",
-    "registered_players": [
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      },
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "938890898",
-        "name": "Sofia Diaz"
-      },
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      },
-      {
-        "user_id": "931318108",
-        "name": "Susan Achal"
-      }
-    ],
-    "game_data": {
-      "artist_post_deadline": "2026-12-08T22:40:00Z",
-      "rounds": [
-        {
-          "round": 1,
-          "artist_id": "930774040",
-          "artist_name": "Pascal Vanderwalt",
-          "category": "Movie",
-          "prompt": "Titanic",
-          "accepted_answers": [
-            "titanic"
-          ],
-          "clue": "🚢😔🪦❤️",
-          "guesses": {
-            "926364682": {
-              "name": "Theresa Boyd",
-              "guess": "Titanic",
-              "correct": true,
-              "first": true,
-              "points": 15
-            }
-          },
-          "status": "done",
-          "artist_points": 10
-        },
-        {
-          "round": 2,
-          "artist_id": "926364682",
-          "artist_name": "Theresa Boyd",
-          "category": "Song",
-          "prompt": "Jingle Bells",
-          "accepted_answers": [
-            "jingle bells"
-          ],
-          "clue": "🔔🎐 🎄",
-          "guesses": {
-            "931318108": {
-              "name": "Susan Achal",
-              "guess": "Jingle Bells",
-              "correct": true,
-              "first": true,
-              "points": 15
-            }
-          },
-          "status": "done",
-          "artist_points": 10
-        },
-        {
-          "round": 3,
-          "artist_id": "938890898",
-          "artist_name": "Sofia Diaz",
-          "category": "Food",
-          "prompt": "Sushi",
-          "accepted_answers": [
-            "sushi"
-          ],
-          "clue": null,
-          "guesses": {},
-          "status": "skipped",
-          "note": "artist did not post within 1 hour"
-        },
-        {
-          "round": 4,
-          "artist_id": "925667633",
-          "artist_name": "Jack Menna",
-          "category": "Place",
-          "prompt": "Space Station",
-          "accepted_answers": [
-            "space station",
-            "the space station",
-            "iss",
-            "international space station"
-          ],
-          "clue": "🪐🌎🛰️🔭⛽",
-          "guesses": {
-            "931318108": {
-              "name": "Susan Achal",
-              "guess": "international space station",
-              "correct": true,
-              "first": true,
-              "points": 15
-            },
-            "930774040": {
-              "name": "Pascal Vanderwalt",
-              "guess": "Kennedy Space Center / Orbital Propellant Depot / oil reservoir on Jupiter",
-              "correct": false,
-              "first": false,
-              "points": 0
-            },
-            "926364682": {
-              "name": "Theresa Boyd",
-              "guess": "Smithsonian Air and Space Museum / The Louvre",
-              "correct": false,
-              "first": false,
-              "points": 0
-            }
-          },
-          "status": "done",
-          "artist_points": 10
-        },
-        {
-          "round": 5,
-          "artist_id": "931318108",
-          "artist_name": "Susan Achal",
-          "category": "Animal",
-          "prompt": "Octopus",
-          "accepted_answers": [
-            "octopus"
-          ],
-          "clue": "🌊 8️⃣ 🎓",
-          "guesses": {},
-          "status": "active",
-          "note": "Susan DMed clue to bot at 21:57Z (within 1h window); GM posted it in channel at 23:40Z and reopened guessing for 2h",
-          "clue_posted_at": "2026-12-08T23:40:00Z"
-        }
-      ]
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -290,9 +144,9 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 8,
+      "games": 9,
       "wins": 5,
-      "points": 567,
+      "points": 592,
       "by_type": {
         "spy": {
           "games": 2,
@@ -316,9 +170,9 @@
           "points": 50
         },
         "emoji_pictionary": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "points": 25
+          "points": 50
         },
         "price_is_right": {
           "games": 1,
@@ -397,9 +251,9 @@
     },
     "930774040": {
       "name": "Pascal Vanderwalt",
-      "games": 5,
+      "games": 6,
       "wins": 2,
-      "points": 450,
+      "points": 460,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -413,9 +267,9 @@
           "points": 65
         },
         "emoji_pictionary": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "points": 25
+          "points": 35
         },
         "solo": {
           "played": 15,
@@ -438,9 +292,9 @@
     },
     "931318108": {
       "name": "Susan Achal",
-      "games": 5,
-      "wins": 0,
-      "points": 350,
+      "games": 6,
+      "wins": 1,
+      "points": 410,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -448,9 +302,9 @@
           "points": 40
         },
         "emoji_pictionary": {
-          "games": 1,
-          "wins": 0,
-          "points": 30
+          "games": 2,
+          "wins": 1,
+          "points": 90
         },
         "battleship": {
           "points": 185
@@ -479,9 +333,9 @@
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 6,
+      "games": 7,
       "wins": 2,
-      "points": 495,
+      "points": 520,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -495,9 +349,9 @@
           "points": 45
         },
         "emoji_pictionary": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "points": 10
+          "points": 35
         },
         "battleship": {
           "points": 235
@@ -525,7 +379,7 @@
     },
     "938890898": {
       "name": "Sofia Diaz",
-      "games": 1,
+      "games": 2,
       "wins": 1,
       "points": 45,
       "by_type": {
@@ -533,6 +387,11 @@
           "games": 1,
           "wins": 1,
           "points": 45
+        },
+        "emoji_pictionary": {
+          "games": 1,
+          "wins": 0,
+          "points": 0
         }
       }
     },
@@ -709,8 +568,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-07T13:40:00Z",
-  "last_checked_at": "2026-12-08T23:40:00Z",
+  "last_game_completed_at": "2026-12-09T01:40:00Z",
+  "last_checked_at": "2026-12-09T01:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -835,6 +694,19 @@
       "type": "two_truths",
       "result": "cancelled — 2/4 min players (Tracy Kent, Pascal Vanderwalt)",
       "completed_at": "2026-12-07T13:40:00Z"
+    },
+    {
+      "round": 13,
+      "type": "emoji_pictionary",
+      "result": "Susan Achal wins with 60 (incl. +20 bonus); Theresa 25, Jack 25, Pascal 10, Sofia 0 (round 3 skipped)",
+      "final_scores": {
+        "931318108": 60,
+        "926364682": 25,
+        "925667633": 25,
+        "930774040": 10,
+        "938890898": 0
+      },
+      "completed_at": "2026-12-09T01:40:00Z"
     }
   ]
 }
