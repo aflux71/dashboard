@@ -27,9 +27,9 @@
     "type": "price_is_right",
     "round_number": 14,
     "status": "active",
-    "phase": "price_3",
-    "phase_started_at": "2026-12-10T15:40:00Z",
-    "phase_deadline": "2026-12-10T17:40:00Z",
+    "phase": "price_4",
+    "phase_started_at": "2026-12-10T17:40:00Z",
+    "phase_deadline": "2026-12-10T19:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -46,7 +46,7 @@
     ],
     "game_data": {
       "currency": "USD",
-      "current_product": 3,
+      "current_product": 4,
       "products": [
         {
           "name": "Costco Kirkland Signature Rotisserie Chicken",
@@ -88,6 +88,11 @@
           "930774040": 45.0,
           "898015158": 38.99,
           "926364682": 50.0
+        },
+        "3": {
+          "930774040": 115.0,
+          "898015158": 112.0,
+          "926364682": 150.0
         }
       },
       "product_results": [
@@ -125,12 +130,30 @@
             "898015158": 5,
             "926364682": 5
           }
+        },
+        {
+          "product": 3,
+          "actual_price": 115.0,
+          "guesses": {
+            "930774040": 115.0,
+            "898015158": 112.0,
+            "926364682": 150.0
+          },
+          "winners": [
+            "930774040"
+          ],
+          "exact": true,
+          "points": {
+            "930774040": 55,
+            "898015158": 5,
+            "926364682": 5
+          }
         }
       ],
       "scores": {
-        "926364682": 60,
-        "930774040": 110,
-        "898015158": 5
+        "926364682": 65,
+        "930774040": 165,
+        "898015158": 10
       }
     }
   },
@@ -689,7 +712,15 @@
       "explanation": "You took the place of the person you passed, so you're now second, not first.",
       "posted_at": "2026-12-10T15:40:00Z",
       "deadline": "2026-12-10T21:40:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "second",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -697,7 +728,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-10T15:40:00Z",
+  "last_checked_at": "2026-12-10T17:40:00Z",
   "round_history": [
     {
       "round": 3,
