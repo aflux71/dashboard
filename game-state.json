@@ -27,9 +27,9 @@
     "type": "price_is_right",
     "round_number": 14,
     "status": "active",
-    "phase": "price_2",
-    "phase_started_at": "2026-12-10T13:40:00Z",
-    "phase_deadline": "2026-12-10T15:40:00Z",
+    "phase": "price_3",
+    "phase_started_at": "2026-12-10T15:40:00Z",
+    "phase_deadline": "2026-12-10T17:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -46,7 +46,7 @@
     ],
     "game_data": {
       "currency": "USD",
-      "current_product": 2,
+      "current_product": 3,
       "products": [
         {
           "name": "Costco Kirkland Signature Rotisserie Chicken",
@@ -83,6 +83,11 @@
         "1": {
           "926364682": 4.99,
           "930774040": 4.99
+        },
+        "2": {
+          "930774040": 45.0,
+          "898015158": 38.99,
+          "926364682": 50.0
         }
       },
       "product_results": [
@@ -102,11 +107,30 @@
             "926364682": 55,
             "930774040": 55
           }
+        },
+        {
+          "product": 2,
+          "actual_price": 45.0,
+          "guesses": {
+            "930774040": 45.0,
+            "898015158": 38.99,
+            "926364682": 50.0
+          },
+          "winners": [
+            "930774040"
+          ],
+          "exact": true,
+          "points": {
+            "930774040": 55,
+            "898015158": 5,
+            "926364682": 5
+          }
         }
       ],
       "scores": {
-        "926364682": 55,
-        "930774040": 55
+        "926364682": 60,
+        "930774040": 110,
+        "898015158": 5
       }
     }
   },
@@ -632,7 +656,8 @@
         "Forward I am heavy, but backward I am not. What am I?",
         "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
         "I have a neck but no head, and I wear a cap. What am I?",
-        "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back)."
+        "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back).",
+        "You're running a race and you pass the person in second place. What place are you in now?"
       ]
     }
   },
@@ -647,16 +672,32 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 13,
-    "last_posted_at": "2026-12-09T15:40:00Z",
-    "active": null
+    "count": 14,
+    "last_posted_at": "2026-12-10T15:40:00Z",
+    "active": {
+      "number": 14,
+      "category": "Logic",
+      "question": "You're running a race and you pass the person in second place. What place are you in now?",
+      "answer": "Second place",
+      "accepted_answers": [
+        "second",
+        "2nd",
+        "second place",
+        "2nd place",
+        "2"
+      ],
+      "explanation": "You took the place of the person you passed, so you're now second, not first.",
+      "posted_at": "2026-12-10T15:40:00Z",
+      "deadline": "2026-12-10T21:40:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-10T13:40:00Z",
+  "last_checked_at": "2026-12-10T15:40:00Z",
   "round_history": [
     {
       "round": 3,
