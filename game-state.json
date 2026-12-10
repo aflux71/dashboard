@@ -27,9 +27,9 @@
     "type": "price_is_right",
     "round_number": 14,
     "status": "active",
-    "phase": "price_1",
-    "phase_started_at": "2026-12-10T01:40:00Z",
-    "phase_deadline": "2026-12-10T03:40:00Z",
+    "phase": "price_2",
+    "phase_started_at": "2026-12-10T13:40:00Z",
+    "phase_deadline": "2026-12-10T15:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -46,7 +46,7 @@
     ],
     "game_data": {
       "currency": "USD",
-      "current_product": 1,
+      "current_product": 2,
       "products": [
         {
           "name": "Costco Kirkland Signature Rotisserie Chicken",
@@ -79,9 +79,35 @@
           "category": "Electronics"
         }
       ],
-      "guesses": {},
-      "product_results": [],
-      "scores": {}
+      "guesses": {
+        "1": {
+          "926364682": 4.99,
+          "930774040": 4.99
+        }
+      },
+      "product_results": [
+        {
+          "product": 1,
+          "actual_price": 4.99,
+          "guesses": {
+            "926364682": 4.99,
+            "930774040": 4.99
+          },
+          "winners": [
+            "926364682",
+            "930774040"
+          ],
+          "exact": true,
+          "points": {
+            "926364682": 55,
+            "930774040": 55
+          }
+        }
+      ],
+      "scores": {
+        "926364682": 55,
+        "930774040": 55
+      }
     }
   },
   "players": {
@@ -313,7 +339,7 @@
       "name": "Pascal Vanderwalt",
       "games": 6,
       "wins": 2,
-      "points": 520,
+      "points": 530,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -336,7 +362,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 235
+          "points": 245
         },
         "spy": {
           "games": 1,
@@ -395,7 +421,7 @@
       "name": "Jack Menna",
       "games": 7,
       "wins": 2,
-      "points": 550,
+      "points": 575,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -414,7 +440,7 @@
           "points": 35
         },
         "battleship": {
-          "points": 245
+          "points": 250
         },
         "hangman": {
           "games": 1,
@@ -427,8 +453,8 @@
           "points": 15
         },
         "solo": {
-          "played": 32,
-          "points": 140
+          "played": 36,
+          "points": 160
         },
         "word_chain": {
           "games": 1,
@@ -630,7 +656,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-10T01:40:00Z",
+  "last_checked_at": "2026-12-10T13:40:00Z",
   "round_history": [
     {
       "round": 3,
