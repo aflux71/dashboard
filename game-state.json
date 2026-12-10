@@ -26,10 +26,10 @@
   "current_game": {
     "type": "price_is_right",
     "round_number": 14,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-09T13:40:00Z",
-    "phase_deadline": "2026-12-10T01:40:00Z",
+    "status": "active",
+    "phase": "price_1",
+    "phase_started_at": "2026-12-10T01:40:00Z",
+    "phase_deadline": "2026-12-10T03:40:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -44,7 +44,45 @@
         "name": "Mayar Nestoruk"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "currency": "USD",
+      "current_product": 1,
+      "products": [
+        {
+          "name": "Costco Kirkland Signature Rotisserie Chicken",
+          "description": "Whole ~3 lb roast chicken from the Costco deli, US price",
+          "actual_price": 4.99,
+          "category": "Food"
+        },
+        {
+          "name": "Stanley Quencher H2.0 FlowState Tumbler 40 oz",
+          "description": "The viral 40 oz insulated tumbler with handle and straw lid",
+          "actual_price": 45.0,
+          "category": "Household"
+        },
+        {
+          "name": "Nike Air Force 1 '07 (men's)",
+          "description": "Classic white leather sneaker",
+          "actual_price": 115.0,
+          "category": "Clothing"
+        },
+        {
+          "name": "LEGO Icons Orchid (set 10311)",
+          "description": "608-piece buildable orchid plant from the Botanical Collection",
+          "actual_price": 49.99,
+          "category": "Fun"
+        },
+        {
+          "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
+          "description": "Base model iPad, 2025",
+          "actual_price": 349.0,
+          "category": "Electronics"
+        }
+      ],
+      "guesses": {},
+      "product_results": [],
+      "scores": {}
+    }
   },
   "players": {
     "878083896": {
@@ -592,7 +630,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-09T23:40:00Z",
+  "last_checked_at": "2026-12-10T01:40:00Z",
   "round_history": [
     {
       "round": 3,
