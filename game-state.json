@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 13,
+  "total_rounds_played": 14,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,164 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "price_is_right",
-    "round_number": 14,
-    "status": "active",
-    "phase": "price_5",
-    "phase_started_at": "2026-12-10T19:40:00Z",
-    "phase_deadline": "2026-12-10T21:40:00Z",
-    "registered_players": [
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      },
-      {
-        "user_id": "898015158",
-        "name": "Mayar Nestoruk"
-      }
-    ],
-    "game_data": {
-      "currency": "USD",
-      "current_product": 5,
-      "products": [
-        {
-          "name": "Costco Kirkland Signature Rotisserie Chicken",
-          "description": "Whole ~3 lb roast chicken from the Costco deli, US price",
-          "actual_price": 4.99,
-          "category": "Food"
-        },
-        {
-          "name": "Stanley Quencher H2.0 FlowState Tumbler 40 oz",
-          "description": "The viral 40 oz insulated tumbler with handle and straw lid",
-          "actual_price": 45.0,
-          "category": "Household"
-        },
-        {
-          "name": "Nike Air Force 1 '07 (men's)",
-          "description": "Classic white leather sneaker",
-          "actual_price": 115.0,
-          "category": "Clothing"
-        },
-        {
-          "name": "LEGO Icons Orchid (set 10311)",
-          "description": "608-piece buildable orchid plant from the Botanical Collection",
-          "actual_price": 49.99,
-          "category": "Fun"
-        },
-        {
-          "name": "Apple iPad 11-inch (A16, 128GB, Wi-Fi)",
-          "description": "Base model iPad, 2025",
-          "actual_price": 349.0,
-          "category": "Electronics"
-        }
-      ],
-      "guesses": {
-        "1": {
-          "926364682": 4.99,
-          "930774040": 4.99
-        },
-        "2": {
-          "930774040": 45.0,
-          "898015158": 38.99,
-          "926364682": 50.0
-        },
-        "3": {
-          "930774040": 115.0,
-          "898015158": 112.0,
-          "926364682": 150.0
-        },
-        "4": {
-          "930774040": 49.99,
-          "898015158": 69.0,
-          "926364682": 64.99
-        }
-      },
-      "product_results": [
-        {
-          "product": 1,
-          "actual_price": 4.99,
-          "guesses": {
-            "926364682": 4.99,
-            "930774040": 4.99
-          },
-          "winners": [
-            "926364682",
-            "930774040"
-          ],
-          "exact": true,
-          "points": {
-            "926364682": 55,
-            "930774040": 55
-          }
-        },
-        {
-          "product": 2,
-          "actual_price": 45.0,
-          "guesses": {
-            "930774040": 45.0,
-            "898015158": 38.99,
-            "926364682": 50.0
-          },
-          "winners": [
-            "930774040"
-          ],
-          "exact": true,
-          "points": {
-            "930774040": 55,
-            "898015158": 5,
-            "926364682": 5
-          }
-        },
-        {
-          "product": 3,
-          "actual_price": 115.0,
-          "guesses": {
-            "930774040": 115.0,
-            "898015158": 112.0,
-            "926364682": 150.0
-          },
-          "winners": [
-            "930774040"
-          ],
-          "exact": true,
-          "points": {
-            "930774040": 55,
-            "898015158": 5,
-            "926364682": 5
-          }
-        },
-        {
-          "product": 4,
-          "actual_price": 49.99,
-          "guesses": {
-            "930774040": 49.99,
-            "898015158": 69.0,
-            "926364682": 64.99
-          },
-          "winners": [
-            "930774040"
-          ],
-          "exact": true,
-          "points": {
-            "930774040": 55,
-            "898015158": 5,
-            "926364682": 5
-          },
-          "note": "Susan Achal (931318108) guessed 49.98 but unregistered — not scored"
-        }
-      ],
-      "scores": {
-        "926364682": 70,
-        "930774040": 220,
-        "898015158": 15
-      }
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -301,9 +144,9 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 9,
+      "games": 10,
       "wins": 5,
-      "points": 602,
+      "points": 677,
       "by_type": {
         "spy": {
           "games": 2,
@@ -332,9 +175,9 @@
           "points": 50
         },
         "price_is_right": {
-          "games": 1,
+          "games": 2,
           "wins": 1,
-          "points": 110
+          "points": 185
         },
         "battleship": {
           "points": 105
@@ -408,9 +251,9 @@
     },
     "930774040": {
       "name": "Pascal Vanderwalt",
-      "games": 6,
-      "wins": 2,
-      "points": 530,
+      "games": 7,
+      "wins": 3,
+      "points": 780,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -418,10 +261,10 @@
           "points": 50
         },
         "brain_teaser": {
-          "answered": 10,
-          "correct": 8,
-          "firsts": 5,
-          "points": 65
+          "answered": 11,
+          "correct": 9,
+          "firsts": 6,
+          "points": 75
         },
         "emoji_pictionary": {
           "games": 2,
@@ -444,6 +287,11 @@
           "games": 1,
           "wins": 1,
           "points": 45
+        },
+        "price_is_right": {
+          "games": 1,
+          "wins": 1,
+          "points": 240
         }
       }
     },
@@ -451,7 +299,7 @@
       "name": "Susan Achal",
       "games": 6,
       "wins": 1,
-      "points": 410,
+      "points": 415,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -467,10 +315,10 @@
           "points": 185
         },
         "brain_teaser": {
-          "answered": 6,
-          "correct": 6,
+          "answered": 7,
+          "correct": 7,
           "firsts": 0,
-          "points": 30
+          "points": 35
         },
         "price_is_right": {
           "games": 1,
@@ -568,9 +416,9 @@
     },
     "898015158": {
       "name": "Mayar Nestoruk",
-      "games": 1,
+      "games": 2,
       "wins": 0,
-      "points": 175,
+      "points": 200,
       "by_type": {
         "battleship": {
           "points": 45
@@ -586,9 +434,9 @@
           "points": 10
         },
         "price_is_right": {
-          "games": 1,
+          "games": 2,
           "wins": 0,
-          "points": 45
+          "points": 70
         }
       }
     },
@@ -674,7 +522,12 @@
         "lululemon Align High-Rise Pant 25\"",
         "YETI Rambler 20 oz Tumbler with MagSlider Lid",
         "Amazon Kindle Paperwhite (12th gen, 16GB, with ads)",
-        "Nintendo Switch 2 (console only)"
+        "Nintendo Switch 2 (console only)",
+        "Costco Kirkland Signature Rotisserie Chicken",
+        "Stanley Quencher H2.0 FlowState Tumbler 40 oz",
+        "Nike Air Force 1 '07 (men's)",
+        "LEGO Icons Orchid (set 10311)",
+        "Apple iPad 11-inch (A16, 128GB, Wi-Fi)"
       ]
     },
     "would_you_rather": {
@@ -721,45 +574,14 @@
     "answer_hours": 6,
     "count": 14,
     "last_posted_at": "2026-12-10T15:40:00Z",
-    "active": {
-      "number": 14,
-      "category": "Logic",
-      "question": "You're running a race and you pass the person in second place. What place are you in now?",
-      "answer": "Second place",
-      "accepted_answers": [
-        "second",
-        "2nd",
-        "second place",
-        "2nd place",
-        "2"
-      ],
-      "explanation": "You took the place of the person you passed, so you're now second, not first.",
-      "posted_at": "2026-12-10T15:40:00Z",
-      "deadline": "2026-12-10T21:40:00Z",
-      "answers": {
-        "930774040": {
-          "name": "Pascal Vanderwalt",
-          "answer": "second",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "2nd place",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-09T01:40:00Z",
-  "last_checked_at": "2026-12-10T19:40:00Z",
+  "last_game_completed_at": "2026-12-10T21:40:00Z",
+  "last_checked_at": "2026-12-10T21:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -897,6 +719,17 @@
         "938890898": 0
       },
       "completed_at": "2026-12-09T01:40:00Z"
+    },
+    {
+      "round": 14,
+      "type": "price_is_right",
+      "result": "Pascal Vanderwalt wins with 240 (4 exact prices in a row, +15 winner bonus, Best Instinct); Theresa 75, Mayar 25",
+      "final_scores": {
+        "930774040": 240,
+        "926364682": 75,
+        "898015158": 25
+      },
+      "completed_at": "2026-12-10T21:40:00Z"
     }
   ]
 }
