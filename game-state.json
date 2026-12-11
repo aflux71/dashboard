@@ -30,7 +30,28 @@
     "phase": "registration",
     "phase_started_at": "2026-12-11T13:38:00Z",
     "phase_deadline": "2026-12-12T01:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "931318108",
+        "name": "Susan Achal"
+      },
+      {
+        "user_id": "932176409",
+        "name": "Karen Wapinski"
+      },
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "930774040",
+        "name": "Pascal Vanderwalt"
+      },
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -76,6 +97,10 @@
     },
     "898015158": {
       "name": "Mayar Nestoruk",
+      "dm_chat_id": null
+    },
+    "932176409": {
+      "name": "Karen Wapinski",
       "dm_chat_id": null
     }
   },
@@ -155,7 +180,7 @@
       "name": "Theresa Boyd",
       "games": 10,
       "wins": 5,
-      "points": 677,
+      "points": 689,
       "by_type": {
         "spy": {
           "games": 2,
@@ -192,8 +217,8 @@
           "points": 105
         },
         "solo": {
-          "played": 10,
-          "points": 37
+          "played": 14,
+          "points": 49
         }
       }
     },
@@ -566,7 +591,8 @@
         "A clock takes 5 seconds to strike 6 o'clock (6 chimes). How many seconds does it take to strike 12 o'clock (12 chimes)?",
         "I have a neck but no head, and I wear a cap. What am I?",
         "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back).",
-        "You're running a race and you pass the person in second place. What place are you in now?"
+        "You're running a race and you pass the person in second place. What place are you in now?",
+        "I'm an 8-letter word, but I usually hold just one letter. What am I?"
       ]
     }
   },
@@ -581,16 +607,30 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 14,
-    "last_posted_at": "2026-12-10T15:40:00Z",
-    "active": null
+    "count": 15,
+    "last_posted_at": "2026-12-11T15:38:00Z",
+    "active": {
+      "number": 15,
+      "category": "Word puzzle",
+      "question": "I'm an 8-letter word, but I usually hold just one letter. What am I?",
+      "answer": "Envelope",
+      "accepted_answers": [
+        "envelope",
+        "an envelope",
+        "envelopes"
+      ],
+      "explanation": "E-N-V-E-L-O-P-E has 8 letters, and it holds a letter (mail) inside.",
+      "posted_at": "2026-12-11T15:38:00Z",
+      "deadline": "2026-12-11T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-11T13:38:00Z",
+  "last_checked_at": "2026-12-11T15:38:00Z",
   "round_history": [
     {
       "round": 3,
