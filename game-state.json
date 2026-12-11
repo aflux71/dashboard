@@ -622,7 +622,22 @@
       "explanation": "E-N-V-E-L-O-P-E has 8 letters, and it holds a letter (mail) inside.",
       "posted_at": "2026-12-11T15:38:00Z",
       "deadline": "2026-12-11T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "Envelope",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "931318108": {
+          "name": "Susan Achal",
+          "answer": "Envelope",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -630,7 +645,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-11T15:38:00Z",
+  "last_checked_at": "2026-12-11T17:38:00Z",
   "round_history": [
     {
       "round": 3,
