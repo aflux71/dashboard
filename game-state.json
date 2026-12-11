@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 6,
+    "rotation_index": 7,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "would_you_rather",
+    "round_number": 15,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-11T13:38:00Z",
+    "phase_deadline": "2026-12-12T01:38:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -253,7 +262,7 @@
       "name": "Pascal Vanderwalt",
       "games": 7,
       "wins": 3,
-      "points": 780,
+      "points": 805,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -276,7 +285,7 @@
           "points": 75
         },
         "battleship": {
-          "points": 245
+          "points": 270
         },
         "spy": {
           "games": 1,
@@ -299,7 +308,7 @@
       "name": "Susan Achal",
       "games": 6,
       "wins": 1,
-      "points": 415,
+      "points": 465,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -312,7 +321,7 @@
           "points": 90
         },
         "battleship": {
-          "points": 185
+          "points": 235
         },
         "brain_teaser": {
           "answered": 7,
@@ -340,7 +349,7 @@
       "name": "Jack Menna",
       "games": 7,
       "wins": 2,
-      "points": 575,
+      "points": 620,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -359,7 +368,7 @@
           "points": 35
         },
         "battleship": {
-          "points": 250
+          "points": 275
         },
         "hangman": {
           "games": 1,
@@ -372,8 +381,8 @@
           "points": 15
         },
         "solo": {
-          "played": 36,
-          "points": 160
+          "played": 40,
+          "points": 180
         },
         "word_chain": {
           "games": 1,
@@ -444,10 +453,10 @@
       "name": "Irving Mendoza",
       "games": 0,
       "wins": 0,
-      "points": 25,
+      "points": 50,
       "by_type": {
         "battleship": {
-          "points": 25
+          "points": 50
         }
       }
     },
@@ -455,10 +464,10 @@
       "name": "Rose Tapan",
       "games": 0,
       "wins": 0,
-      "points": 55,
+      "points": 80,
       "by_type": {
         "battleship": {
-          "points": 55
+          "points": 80
         }
       }
     }
@@ -581,7 +590,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-11T01:38:00Z",
+  "last_checked_at": "2026-12-11T13:38:00Z",
   "round_history": [
     {
       "round": 3,
