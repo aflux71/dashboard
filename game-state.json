@@ -287,7 +287,7 @@
       "name": "Pascal Vanderwalt",
       "games": 7,
       "wins": 3,
-      "points": 805,
+      "points": 815,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -295,10 +295,10 @@
           "points": 50
         },
         "brain_teaser": {
-          "answered": 11,
-          "correct": 9,
-          "firsts": 6,
-          "points": 75
+          "answered": 12,
+          "correct": 10,
+          "firsts": 7,
+          "points": 85
         },
         "emoji_pictionary": {
           "games": 2,
@@ -333,7 +333,7 @@
       "name": "Susan Achal",
       "games": 6,
       "wins": 1,
-      "points": 465,
+      "points": 470,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -349,10 +349,10 @@
           "points": 235
         },
         "brain_teaser": {
-          "answered": 7,
-          "correct": 7,
+          "answered": 8,
+          "correct": 8,
           "firsts": 0,
-          "points": 35
+          "points": 40
         },
         "price_is_right": {
           "games": 1,
@@ -609,43 +609,14 @@
     "answer_hours": 6,
     "count": 15,
     "last_posted_at": "2026-12-11T15:38:00Z",
-    "active": {
-      "number": 15,
-      "category": "Word puzzle",
-      "question": "I'm an 8-letter word, but I usually hold just one letter. What am I?",
-      "answer": "Envelope",
-      "accepted_answers": [
-        "envelope",
-        "an envelope",
-        "envelopes"
-      ],
-      "explanation": "E-N-V-E-L-O-P-E has 8 letters, and it holds a letter (mail) inside.",
-      "posted_at": "2026-12-11T15:38:00Z",
-      "deadline": "2026-12-11T21:38:00Z",
-      "answers": {
-        "930774040": {
-          "name": "Pascal Vanderwalt",
-          "answer": "Envelope",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "931318108": {
-          "name": "Susan Achal",
-          "answer": "Envelope",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-11T19:38:00Z",
+  "last_checked_at": "2026-12-11T21:38:00Z",
   "round_history": [
     {
       "round": 3,
