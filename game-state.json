@@ -26,10 +26,10 @@
   "current_game": {
     "type": "would_you_rather",
     "round_number": 15,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-11T13:38:00Z",
-    "phase_deadline": "2026-12-12T01:38:00Z",
+    "status": "active",
+    "phase": "vote_1",
+    "phase_started_at": "2026-12-12T01:38:00Z",
+    "phase_deadline": "2026-12-12T04:38:00Z",
     "registered_players": [
       {
         "user_id": "931318108",
@@ -52,7 +52,39 @@
         "name": "Jack Menna"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "dilemmas": [
+        {
+          "option_a": "Be able to pause time (everyone else freezes, you don't age)",
+          "option_b": "Be able to rewind the last 10 minutes, as often as you like",
+          "category": "Superpowers"
+        },
+        {
+          "option_a": "Free coffee for life",
+          "option_b": "Free pizza for life",
+          "category": "Food"
+        },
+        {
+          "option_a": "A 4-day work week with the same pay",
+          "option_b": "A 5-day week with a 30% raise",
+          "category": "Work"
+        },
+        {
+          "option_a": "Fight one horse-sized duck",
+          "option_b": "Fight 100 duck-sized horses",
+          "category": "Absurd"
+        },
+        {
+          "option_a": "Visit every country but only for 1 day each",
+          "option_b": "Live in one dream country for 10 years",
+          "category": "Travel"
+        }
+      ],
+      "current_dilemma": 1,
+      "votes": {},
+      "results": [],
+      "scores": {}
+    }
   },
   "players": {
     "878083896": {
@@ -616,7 +648,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-11T23:38:00Z",
+  "last_checked_at": "2026-12-12T01:38:00Z",
   "round_history": [
     {
       "round": 3,
