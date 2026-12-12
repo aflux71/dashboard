@@ -27,9 +27,9 @@
     "type": "would_you_rather",
     "round_number": 15,
     "status": "active",
-    "phase": "vote_3",
-    "phase_started_at": "2026-12-12T17:38:00Z",
-    "phase_deadline": "2026-12-12T20:38:00Z",
+    "phase": "vote_4",
+    "phase_started_at": "2026-12-12T21:38:00Z",
+    "phase_deadline": "2026-12-13T00:38:00Z",
     "registered_players": [
       {
         "user_id": "931318108",
@@ -80,7 +80,7 @@
           "category": "Travel"
         }
       ],
-      "current_dilemma": 3,
+      "current_dilemma": 4,
       "votes": {
         "1": {
           "930774040": "A",
@@ -93,7 +93,8 @@
         },
         "3": {
           "925667633": "B"
-        }
+        },
+        "4": {}
       },
       "results": [
         {
@@ -120,11 +121,22 @@
             "930774040": 5
           },
           "note": "Pascal's vote arrived 17:01Z, after deadline but before phase closed; accepted"
+        },
+        {
+          "dilemma": 3,
+          "a": 0,
+          "b": 1,
+          "minority": null,
+          "tied": false,
+          "points": {
+            "925667633": 5
+          },
+          "note": "Only Jack voted; unanimous, majority +5"
         }
       ],
       "scores": {
         "930774040": 15,
-        "925667633": 35,
+        "925667633": 40,
         "926364682": 5
       }
     }
@@ -691,7 +703,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-12T19:38:00Z",
+  "last_checked_at": "2026-12-12T21:38:00Z",
   "round_history": [
     {
       "round": 3,
