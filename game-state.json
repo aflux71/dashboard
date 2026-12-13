@@ -354,7 +354,7 @@
       "name": "Jack Menna",
       "games": 8,
       "wins": 3,
-      "points": 690,
+      "points": 710,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -386,8 +386,8 @@
           "points": 15
         },
         "solo": {
-          "played": 40,
-          "points": 180
+          "played": 44,
+          "points": 200
         },
         "word_chain": {
           "games": 1,
@@ -607,7 +607,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-13T13:38:00Z",
-  "last_checked_at": "2026-12-13T13:38:00Z",
+  "last_checked_at": "2026-12-13T15:38:00Z",
   "round_history": [
     {
       "round": 3,
