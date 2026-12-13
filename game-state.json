@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 14,
+  "total_rounds_played": 15,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,139 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "would_you_rather",
-    "round_number": 15,
-    "status": "active",
-    "phase": "vote_5",
-    "phase_started_at": "2026-12-13T01:38:00Z",
-    "phase_deadline": "2026-12-13T04:38:00Z",
-    "registered_players": [
-      {
-        "user_id": "931318108",
-        "name": "Susan Achal"
-      },
-      {
-        "user_id": "932176409",
-        "name": "Karen Wapinski"
-      },
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      },
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      }
-    ],
-    "game_data": {
-      "dilemmas": [
-        {
-          "option_a": "Be able to pause time (everyone else freezes, you don't age)",
-          "option_b": "Be able to rewind the last 10 minutes, as often as you like",
-          "category": "Superpowers"
-        },
-        {
-          "option_a": "Free coffee for life",
-          "option_b": "Free pizza for life",
-          "category": "Food"
-        },
-        {
-          "option_a": "A 4-day work week with the same pay",
-          "option_b": "A 5-day week with a 30% raise",
-          "category": "Work"
-        },
-        {
-          "option_a": "Fight one horse-sized duck",
-          "option_b": "Fight 100 duck-sized horses",
-          "category": "Absurd"
-        },
-        {
-          "option_a": "Visit every country but only for 1 day each",
-          "option_b": "Live in one dream country for 10 years",
-          "category": "Travel"
-        }
-      ],
-      "current_dilemma": 5,
-      "votes": {
-        "1": {
-          "930774040": "A",
-          "925667633": "B"
-        },
-        "2": {
-          "925667633": "B",
-          "926364682": "A",
-          "930774040": "A"
-        },
-        "3": {
-          "925667633": "B"
-        },
-        "4": {
-          "925667633": "B",
-          "926364682": "A"
-        },
-        "5": {}
-      },
-      "results": [
-        {
-          "dilemma": 1,
-          "a": 1,
-          "b": 1,
-          "minority": null,
-          "tied": true,
-          "points": {
-            "930774040": 10,
-            "925667633": 10
-          }
-        },
-        {
-          "dilemma": 2,
-          "a": 2,
-          "b": 1,
-          "minority": "B",
-          "tied": false,
-          "lone_wolf": "925667633",
-          "points": {
-            "925667633": 25,
-            "926364682": 5,
-            "930774040": 5
-          },
-          "note": "Pascal's vote arrived 17:01Z, after deadline but before phase closed; accepted"
-        },
-        {
-          "dilemma": 3,
-          "a": 0,
-          "b": 1,
-          "minority": null,
-          "tied": false,
-          "points": {
-            "925667633": 5
-          },
-          "note": "Only Jack voted; unanimous, majority +5"
-        },
-        {
-          "dilemma": 4,
-          "a": 1,
-          "b": 1,
-          "minority": null,
-          "tied": true,
-          "points": {
-            "925667633": 10,
-            "926364682": 10
-          }
-        }
-      ],
-      "scores": {
-        "930774040": 15,
-        "925667633": 50,
-        "926364682": 15
-      }
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -280,9 +148,9 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 10,
+      "games": 11,
       "wins": 5,
-      "points": 697,
+      "points": 712,
       "by_type": {
         "spy": {
           "games": 2,
@@ -321,6 +189,11 @@
         "solo": {
           "played": 16,
           "points": 57
+        },
+        "would_you_rather": {
+          "games": 1,
+          "wins": 0,
+          "points": 15
         }
       }
     },
@@ -387,9 +260,9 @@
     },
     "930774040": {
       "name": "Pascal Vanderwalt",
-      "games": 7,
+      "games": 8,
       "wins": 3,
-      "points": 815,
+      "points": 830,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -428,6 +301,11 @@
           "games": 1,
           "wins": 1,
           "points": 240
+        },
+        "would_you_rather": {
+          "games": 1,
+          "wins": 0,
+          "points": 15
         }
       }
     },
@@ -474,9 +352,9 @@
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 7,
-      "wins": 2,
-      "points": 620,
+      "games": 8,
+      "wins": 3,
+      "points": 690,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -515,6 +393,11 @@
           "games": 1,
           "wins": 0,
           "points": 5
+        },
+        "would_you_rather": {
+          "games": 1,
+          "wins": 1,
+          "points": 70
         }
       }
     },
@@ -625,7 +508,7 @@
           "How many hearts does an octopus have?",
           "What is the capital city of Australia?",
           "In the board game Monopoly, what colour are the two most expensive properties (Boardwalk and Park Place)?",
-          "Lavender belongs to which plant family — the same family as basil and rosemary?",
+          "Lavender belongs to which plant family \u2014 the same family as basil and rosemary?",
           "What year did the Titanic sink?"
         ]
       ]
@@ -667,7 +550,13 @@
       ]
     },
     "would_you_rather": {
-      "dilemmas_used": []
+      "dilemmas_used": [
+        "Be able to pause time (everyone else freezes, you don't age) / Be able to rewind the last 10 minutes, as often as you like",
+        "Free coffee for life / Free pizza for life",
+        "A 4-day work week with the same pay / A 5-day week with a 30% raise",
+        "Fight one horse-sized duck / Fight 100 duck-sized horses",
+        "Visit every country but only for 1 day each / Live in one dream country for 10 years"
+      ]
     },
     "hangman": {
       "words_used": [
@@ -717,8 +606,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-10T21:40:00Z",
-  "last_checked_at": "2026-12-13T01:38:00Z",
+  "last_game_completed_at": "2026-12-13T13:38:00Z",
+  "last_checked_at": "2026-12-13T13:38:00Z",
   "round_history": [
     {
       "round": 3,
@@ -741,7 +630,7 @@
     {
       "round": 4,
       "type": "two_truths",
-      "result": "cancelled — 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
+      "result": "cancelled \u2014 3/4 min players (Tracy Kent, Theresa Boyd, Allie Siblock)",
       "completed_at": "2026-11-23T13:40:00Z"
     },
     {
@@ -774,7 +663,7 @@
     {
       "round": 7,
       "type": "would_you_rather",
-      "result": "cancelled — 2/4 min players (Susan Achal, Jack Menna)",
+      "result": "cancelled \u2014 2/4 min players (Susan Achal, Jack Menna)",
       "completed_at": "2026-11-28T13:40:00Z"
     },
     {
@@ -841,7 +730,7 @@
     {
       "round": 12,
       "type": "two_truths",
-      "result": "cancelled — 2/4 min players (Tracy Kent, Pascal Vanderwalt)",
+      "result": "cancelled \u2014 2/4 min players (Tracy Kent, Pascal Vanderwalt)",
       "completed_at": "2026-12-07T13:40:00Z"
     },
     {
@@ -867,6 +756,17 @@
         "898015158": 25
       },
       "completed_at": "2026-12-10T21:40:00Z"
+    },
+    {
+      "round": 15,
+      "type": "would_you_rather",
+      "result": "Jack Menna wins with 70 (lone wolf on D2, Most Unique Thinker +10, Most Popular +5); Theresa 15, Pascal 15; Susan & Karen registered but didn't vote",
+      "final_scores": {
+        "925667633": 70,
+        "926364682": 15,
+        "930774040": 15
+      },
+      "completed_at": "2026-12-13T13:38:00Z"
     }
   ]
 }
