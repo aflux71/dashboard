@@ -120,7 +120,7 @@
         "926364682": 5
       },
       "last_read_ms": 1797266368122,
-      "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players. Display: use ⬜ for blanks (underscores get eaten by Cliq markdown) plus a public grid image."
+      "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players. Display: board is a public grid image (see games/hangman.md Word Phase), never text blanks."
     }
   },
   "players": {
