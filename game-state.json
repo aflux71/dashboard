@@ -26,10 +26,10 @@
   "current_game": {
     "type": "hangman",
     "round_number": 16,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-13T17:38:00Z",
-    "phase_deadline": "2026-12-14T05:38:00Z",
+    "status": "active",
+    "phase": "word_1",
+    "phase_started_at": "2026-12-14T13:38:00Z",
+    "phase_deadline": "2026-12-14T15:08:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -40,7 +40,65 @@
         "name": "Jack Menna"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "words": [
+        {
+          "word": "FLAMINGO",
+          "category": "Animals",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "letter_credits": {},
+          "participants": []
+        },
+        {
+          "word": "JUMANJI",
+          "category": "Movies",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "letter_credits": {},
+          "participants": []
+        },
+        {
+          "word": "ICELAND",
+          "category": "Countries",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "letter_credits": {},
+          "participants": []
+        },
+        {
+          "word": "SPOTIFY",
+          "category": "Brands",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "letter_credits": {},
+          "participants": []
+        },
+        {
+          "word": "VOLLEYBALL",
+          "category": "Sports",
+          "guessed_letters": [],
+          "wrong_guesses": [],
+          "solved": false,
+          "solver": null,
+          "letter_credits": {},
+          "participants": []
+        }
+      ],
+      "current_word": 1,
+      "word_minutes": 90,
+      "scores": {},
+      "last_read_ms": 1797183480000,
+      "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players."
+    }
   },
   "players": {
     "878083896": {
@@ -625,7 +683,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-13T13:38:00Z",
-  "last_checked_at": "2026-12-14T01:38:00Z",
+  "last_checked_at": "2026-12-14T13:38:00Z",
   "round_history": [
     {
       "round": 3,
