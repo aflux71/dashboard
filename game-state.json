@@ -28,8 +28,8 @@
     "round_number": 16,
     "status": "active",
     "phase": "word_2",
-    "phase_started_at": "2026-12-14T15:38:00Z",
-    "phase_deadline": "2026-12-14T17:08:00Z",
+    "phase_started_at": "2026-12-14T17:38:00Z",
+    "phase_deadline": "2026-12-14T19:08:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -66,12 +66,22 @@
         {
           "word": "JUMANJI",
           "category": "Movies",
-          "guessed_letters": [],
-          "wrong_guesses": [],
+          "guessed_letters": [
+            "R",
+            "E"
+          ],
+          "wrong_guesses": [
+            "R",
+            "E"
+          ],
           "solved": false,
           "solver": null,
           "letter_credits": {},
-          "participants": []
+          "participants": [
+            "926364682",
+            "925667633"
+          ],
+          "note": "Original window 15:38-17:08Z timed out with players confused by markdown-eaten underscores; display fixed (⬜ boxes + public grid image) and window re-opened 90 min."
         },
         {
           "word": "ICELAND",
@@ -109,8 +119,8 @@
       "scores": {
         "926364682": 5
       },
-      "last_read_ms": 1797256074476,
-      "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players."
+      "last_read_ms": 1797266368122,
+      "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players. Display: use ⬜ for blanks (underscores get eaten by Cliq markdown) plus a public grid image."
     }
   },
   "players": {
@@ -704,7 +714,22 @@
       "explanation": "Star + fish = starfish (a.k.a. sea star).",
       "posted_at": "2026-12-14T15:38:00Z",
       "deadline": "2026-12-14T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "Starfish",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "starfish",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -712,7 +737,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-13T13:38:00Z",
-  "last_checked_at": "2026-12-14T15:38:00Z",
+  "last_checked_at": "2026-12-14T17:38:00Z",
   "round_history": [
     {
       "round": 3,
