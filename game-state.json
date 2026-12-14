@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 16,
     "status": "active",
-    "phase": "word_2",
-    "phase_started_at": "2026-12-14T17:38:00Z",
-    "phase_deadline": "2026-12-14T19:08:00Z",
+    "phase": "word_3",
+    "phase_started_at": "2026-12-14T19:39:00Z",
+    "phase_deadline": "2026-12-14T21:09:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -38,6 +38,10 @@
       {
         "user_id": "925667633",
         "name": "Jack Menna"
+      },
+      {
+        "user_id": "898015158",
+        "name": "Mayar Nestoruk"
       }
     ],
     "game_data": {
@@ -68,7 +72,9 @@
           "category": "Movies",
           "guessed_letters": [
             "R",
-            "E"
+            "E",
+            "A",
+            "J"
           ],
           "wrong_guesses": [
             "R",
@@ -76,12 +82,17 @@
           ],
           "solved": false,
           "solver": null,
-          "letter_credits": {},
+          "letter_credits": {
+            "A": "898015158",
+            "J": "925667633"
+          },
           "participants": [
             "926364682",
-            "925667633"
+            "925667633",
+            "898015158"
           ],
-          "note": "Original window 15:38-17:08Z timed out with players confused by markdown-eaten underscores; display fixed (⬜ boxes + public grid image) and window re-opened 90 min."
+          "note": "Original window 15:38-17:08Z timed out with players confused by markdown-eaten underscores; display fixed (⬜ boxes + public grid image) and window re-opened 90 min.",
+          "result": "timed_out"
         },
         {
           "word": "ICELAND",
@@ -114,12 +125,14 @@
           "participants": []
         }
       ],
-      "current_word": 2,
+      "current_word": 3,
       "word_minutes": 90,
       "scores": {
-        "926364682": 5
+        "926364682": 5,
+        "898015158": 5,
+        "925667633": 5
       },
-      "last_read_ms": 1797266368122,
+      "last_read_ms": 1797274076093,
       "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players. Display: board is a public grid image (see games/hangman.md Word Phase), never text blanks."
     }
   },
@@ -737,7 +750,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-13T13:38:00Z",
-  "last_checked_at": "2026-12-14T17:38:00Z",
+  "last_checked_at": "2026-12-14T19:38:00Z",
   "round_history": [
     {
       "round": 3,
