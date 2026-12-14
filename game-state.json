@@ -27,9 +27,9 @@
     "type": "hangman",
     "round_number": 16,
     "status": "active",
-    "phase": "word_1",
-    "phase_started_at": "2026-12-14T13:38:00Z",
-    "phase_deadline": "2026-12-14T15:08:00Z",
+    "phase": "word_2",
+    "phase_started_at": "2026-12-14T15:38:00Z",
+    "phase_deadline": "2026-12-14T17:08:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -45,12 +45,23 @@
         {
           "word": "FLAMINGO",
           "category": "Animals",
-          "guessed_letters": [],
-          "wrong_guesses": [],
+          "guessed_letters": [
+            "A",
+            "E"
+          ],
+          "wrong_guesses": [
+            "E"
+          ],
           "solved": false,
           "solver": null,
-          "letter_credits": {},
-          "participants": []
+          "letter_credits": {
+            "A": "926364682"
+          },
+          "participants": [
+            "926364682",
+            "925667633"
+          ],
+          "result": "timed_out"
         },
         {
           "word": "JUMANJI",
@@ -93,10 +104,12 @@
           "participants": []
         }
       ],
-      "current_word": 1,
+      "current_word": 2,
       "word_minutes": 90,
-      "scores": {},
-      "last_read_ms": 1797183480000,
+      "scores": {
+        "926364682": 5
+      },
+      "last_read_ms": 1797256074476,
       "notes": "Late joiners allowed: anyone who replies I'm in before guessing is added to registered_players."
     }
   },
@@ -659,7 +672,8 @@
         "I have a neck but no head, and I wear a cap. What am I?",
         "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back).",
         "You're running a race and you pass the person in second place. What place are you in now?",
-        "I'm an 8-letter word, but I usually hold just one letter. What am I?"
+        "I'm an 8-letter word, but I usually hold just one letter. What am I?",
+        "Rebus: 🌟 + 🐟 — what creature am I?"
       ]
     }
   },
@@ -674,16 +688,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 15,
-    "last_posted_at": "2026-12-11T15:38:00Z",
-    "active": null
+    "count": 16,
+    "last_posted_at": "2026-12-14T15:38:00Z",
+    "active": {
+      "number": 16,
+      "category": "Rebus / emoji",
+      "question": "🌟 + 🐟 — What creature am I?",
+      "answer": "Starfish",
+      "accepted_answers": [
+        "starfish",
+        "star fish",
+        "a starfish",
+        "sea star"
+      ],
+      "explanation": "Star + fish = starfish (a.k.a. sea star).",
+      "posted_at": "2026-12-14T15:38:00Z",
+      "deadline": "2026-12-14T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-13T13:38:00Z",
-  "last_checked_at": "2026-12-14T13:38:00Z",
+  "last_checked_at": "2026-12-14T15:38:00Z",
   "round_history": [
     {
       "round": 3,
