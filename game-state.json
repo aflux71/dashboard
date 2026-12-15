@@ -30,7 +30,16 @@
     "phase": "registration",
     "phase_started_at": "2026-12-15T13:38:00Z",
     "phase_deadline": "2026-12-16T01:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
+      },
+      {
+        "user_id": "930774040",
+        "name": "Pascal Vanderwalt"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -608,7 +617,8 @@
         "Name a common English word that has THREE double letters in a row (like aa-bb-cc, back to back).",
         "You're running a race and you pass the person in second place. What place are you in now?",
         "I'm an 8-letter word, but I usually hold just one letter. What am I?",
-        "Rebus: 🌟 + 🐟 — what creature am I?"
+        "Rebus: 🌟 + 🐟 — what creature am I?",
+        "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?"
       ]
     }
   },
@@ -623,16 +633,34 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 16,
-    "last_posted_at": "2026-12-14T15:38:00Z",
-    "active": null
+    "count": 17,
+    "last_posted_at": "2026-12-15T15:38:00Z",
+    "active": {
+      "number": 17,
+      "category": "Quick math",
+      "question": "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?",
+      "answer": "50 cents ($0.50)",
+      "accepted_answers": [
+        "50 cents",
+        "$0.50",
+        "0.50",
+        ".50",
+        "50c",
+        "fifty cents",
+        "$.50"
+      ],
+      "explanation": "Sachet $0.50 + candle $10.50 = $11, and $10.50 is exactly $10 more (not $1 + $10!).",
+      "posted_at": "2026-12-15T15:38:00Z",
+      "deadline": "2026-12-15T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-15T01:40:00Z",
-  "last_checked_at": "2026-12-15T13:38:00Z",
+  "last_checked_at": "2026-12-15T15:38:00Z",
   "round_history": [
     {
       "round": 3,
