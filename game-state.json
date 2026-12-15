@@ -38,6 +38,10 @@
       {
         "user_id": "930774040",
         "name": "Pascal Vanderwalt"
+      },
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
       }
     ],
     "game_data": {}
@@ -652,7 +656,15 @@
       "explanation": "Sachet $0.50 + candle $10.50 = $11, and $10.50 is exactly $10 more (not $1 + $10!).",
       "posted_at": "2026-12-15T15:38:00Z",
       "deadline": "2026-12-15T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "$.50",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -660,7 +672,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-15T01:40:00Z",
-  "last_checked_at": "2026-12-15T15:38:00Z",
+  "last_checked_at": "2026-12-15T17:38:00Z",
   "round_history": [
     {
       "round": 3,
