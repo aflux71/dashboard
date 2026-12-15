@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 0,
+    "rotation_index": 1,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "spy",
+    "round_number": 17,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-15T13:38:00Z",
+    "phase_deadline": "2026-12-16T01:38:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -359,7 +368,7 @@
       "name": "Jack Menna",
       "games": 9,
       "wins": 4,
-      "points": 740,
+      "points": 780,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -391,8 +400,8 @@
           "points": 15
         },
         "solo": {
-          "played": 44,
-          "points": 200
+          "played": 52,
+          "points": 240
         },
         "word_chain": {
           "games": 1,
@@ -623,7 +632,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-15T01:40:00Z",
-  "last_checked_at": "2026-12-15T01:40:00Z",
+  "last_checked_at": "2026-12-15T13:38:00Z",
   "round_history": [
     {
       "round": 3,
