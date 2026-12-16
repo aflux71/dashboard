@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 16,
+  "total_rounds_played": 17,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,29 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "spy",
-    "round_number": 17,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-15T13:38:00Z",
-    "phase_deadline": "2026-12-16T01:38:00Z",
-    "registered_players": [
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      },
-      {
-        "user_id": "930774040",
-        "name": "Pascal Vanderwalt"
-      },
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      }
-    ],
-    "game_data": {}
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -645,8 +623,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-15T01:40:00Z",
-  "last_checked_at": "2026-12-15T23:38:00Z",
+  "last_game_completed_at": "2026-12-16T01:38:00Z",
+  "last_checked_at": "2026-12-16T01:38:00Z",
   "round_history": [
     {
       "round": 3,
@@ -818,6 +796,12 @@
         "927087872": 5
       },
       "completed_at": "2026-12-15T01:40:00Z"
+    },
+    {
+      "round": 17,
+      "type": "spy",
+      "result": "cancelled — 3/4 min players (Jack Menna, Pascal Vanderwalt, Theresa Boyd)",
+      "completed_at": "2026-12-16T01:38:00Z"
     }
   ]
 }
