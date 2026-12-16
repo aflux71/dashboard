@@ -645,7 +645,23 @@
       "explanation": "You have to crack an egg before you can cook with it.",
       "posted_at": "2026-12-16T15:38:00Z",
       "deadline": "2026-12-16T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "glow stick",
+          "correct": true,
+          "first": true,
+          "points": 10,
+          "note": "accepted - glow sticks must be snapped to use"
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "an egg",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -653,7 +669,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-16T01:38:00Z",
-  "last_checked_at": "2026-12-16T15:38:00Z",
+  "last_checked_at": "2026-12-16T17:38:00Z",
   "round_history": [
     {
       "round": 3,
