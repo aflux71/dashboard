@@ -164,7 +164,7 @@
       "name": "Theresa Boyd",
       "games": 12,
       "wins": 6,
-      "points": 747,
+      "points": 752,
       "by_type": {
         "spy": {
           "games": 2,
@@ -182,10 +182,10 @@
           "points": 90
         },
         "brain_teaser": {
-          "answered": 8,
-          "correct": 8,
+          "answered": 9,
+          "correct": 9,
           "firsts": 6,
-          "points": 70
+          "points": 75
         },
         "emoji_pictionary": {
           "games": 2,
@@ -373,7 +373,7 @@
       "name": "Jack Menna",
       "games": 9,
       "wins": 4,
-      "points": 780,
+      "points": 790,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -381,10 +381,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 7,
-          "correct": 7,
-          "firsts": 3,
-          "points": 50
+          "answered": 8,
+          "correct": 8,
+          "firsts": 4,
+          "points": 60
         },
         "emoji_pictionary": {
           "games": 2,
@@ -632,44 +632,14 @@
     "answer_hours": 6,
     "count": 18,
     "last_posted_at": "2026-12-16T15:38:00Z",
-    "active": {
-      "number": 18,
-      "category": "Riddle",
-      "question": "What has to be broken before you can use it?",
-      "answer": "An egg",
-      "accepted_answers": [
-        "egg",
-        "an egg",
-        "eggs"
-      ],
-      "explanation": "You have to crack an egg before you can cook with it.",
-      "posted_at": "2026-12-16T15:38:00Z",
-      "deadline": "2026-12-16T21:38:00Z",
-      "answers": {
-        "925667633": {
-          "name": "Jack Menna",
-          "answer": "glow stick",
-          "correct": true,
-          "first": true,
-          "points": 10,
-          "note": "accepted - glow sticks must be snapped to use"
-        },
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "an egg",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-16T01:38:00Z",
-  "last_checked_at": "2026-12-16T19:38:00Z",
+  "last_checked_at": "2026-12-16T21:38:00Z",
   "round_history": [
     {
       "round": 3,
