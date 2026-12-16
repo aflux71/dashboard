@@ -30,7 +30,12 @@
     "phase": "registration",
     "phase_started_at": "2026-12-16T13:38:00Z",
     "phase_deadline": "2026-12-17T01:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -609,7 +614,8 @@
         "You're running a race and you pass the person in second place. What place are you in now?",
         "I'm an 8-letter word, but I usually hold just one letter. What am I?",
         "Rebus: 🌟 + 🐟 — what creature am I?",
-        "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?"
+        "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?",
+        "What has to be broken before you can use it?"
       ]
     }
   },
@@ -624,16 +630,30 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 17,
-    "last_posted_at": "2026-12-15T15:38:00Z",
-    "active": null
+    "count": 18,
+    "last_posted_at": "2026-12-16T15:38:00Z",
+    "active": {
+      "number": 18,
+      "category": "Riddle",
+      "question": "What has to be broken before you can use it?",
+      "answer": "An egg",
+      "accepted_answers": [
+        "egg",
+        "an egg",
+        "eggs"
+      ],
+      "explanation": "You have to crack an egg before you can cook with it.",
+      "posted_at": "2026-12-16T15:38:00Z",
+      "deadline": "2026-12-16T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-16T01:38:00Z",
-  "last_checked_at": "2026-12-16T13:38:00Z",
+  "last_checked_at": "2026-12-16T15:38:00Z",
   "round_history": [
     {
       "round": 3,
