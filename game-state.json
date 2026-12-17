@@ -654,7 +654,22 @@
       "explanation": "Each number doubles the last one, minus 1 (17 × 2 − 1 = 33).",
       "posted_at": "2026-12-17T15:38:00Z",
       "deadline": "2026-12-17T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "937475665": {
+          "name": "Jessica Heisler",
+          "answer": "33",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "33",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -662,7 +677,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-17T15:38:00Z",
+  "last_checked_at": "2026-12-17T17:38:00Z",
   "round_history": [
     {
       "round": 3,
