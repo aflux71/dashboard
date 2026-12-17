@@ -172,7 +172,7 @@
       "name": "Theresa Boyd",
       "games": 12,
       "wins": 6,
-      "points": 752,
+      "points": 757,
       "by_type": {
         "spy": {
           "games": 2,
@@ -190,10 +190,10 @@
           "points": 90
         },
         "brain_teaser": {
-          "answered": 9,
-          "correct": 9,
+          "answered": 10,
+          "correct": 10,
           "firsts": 6,
-          "points": 75
+          "points": 80
         },
         "emoji_pictionary": {
           "games": 2,
@@ -228,7 +228,7 @@
       "name": "Jessica Heisler",
       "games": 4,
       "wins": 1,
-      "points": 110,
+      "points": 120,
       "by_type": {
         "spy": {
           "games": 1,
@@ -249,6 +249,12 @@
           "games": 1,
           "wins": 1,
           "points": 45
+        },
+        "brain_teaser": {
+          "answered": 1,
+          "correct": 1,
+          "firsts": 1,
+          "points": 10
         }
       }
     },
@@ -641,43 +647,14 @@
     "answer_hours": 6,
     "count": 19,
     "last_posted_at": "2026-12-17T15:38:00Z",
-    "active": {
-      "number": 19,
-      "category": "Number sequence",
-      "question": "Number sequence: 2, 3, 5, 9, 17, ?",
-      "answer": "33",
-      "accepted_answers": [
-        "33",
-        "thirty-three",
-        "thirty three"
-      ],
-      "explanation": "Each number doubles the last one, minus 1 (17 × 2 − 1 = 33).",
-      "posted_at": "2026-12-17T15:38:00Z",
-      "deadline": "2026-12-17T21:38:00Z",
-      "answers": {
-        "937475665": {
-          "name": "Jessica Heisler",
-          "answer": "33",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "33",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-17T19:38:00Z",
+  "last_checked_at": "2026-12-17T21:38:00Z",
   "round_history": [
     {
       "round": 3,
