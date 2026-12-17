@@ -30,7 +30,20 @@
     "phase": "registration",
     "phase_started_at": "2026-12-17T13:38:00Z",
     "phase_deadline": "2026-12-18T01:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "937475665",
+        "name": "Jessica Heisler"
+      },
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -610,7 +623,8 @@
         "I'm an 8-letter word, but I usually hold just one letter. What am I?",
         "Rebus: 🌟 + 🐟 — what creature am I?",
         "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?",
-        "What has to be broken before you can use it?"
+        "What has to be broken before you can use it?",
+        "Number sequence: 2, 3, 5, 9, 17, ?"
       ]
     }
   },
@@ -625,16 +639,30 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 18,
-    "last_posted_at": "2026-12-16T15:38:00Z",
-    "active": null
+    "count": 19,
+    "last_posted_at": "2026-12-17T15:38:00Z",
+    "active": {
+      "number": 19,
+      "category": "Number sequence",
+      "question": "Number sequence: 2, 3, 5, 9, 17, ?",
+      "answer": "33",
+      "accepted_answers": [
+        "33",
+        "thirty-three",
+        "thirty three"
+      ],
+      "explanation": "Each number doubles the last one, minus 1 (17 × 2 − 1 = 33).",
+      "posted_at": "2026-12-17T15:38:00Z",
+      "deadline": "2026-12-17T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-17T13:38:00Z",
+  "last_checked_at": "2026-12-17T15:38:00Z",
   "round_history": [
     {
       "round": 3,
