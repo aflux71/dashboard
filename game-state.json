@@ -27,9 +27,9 @@
     "type": "word_chain",
     "round_number": 19,
     "status": "active",
-    "phase": "play_1",
-    "phase_started_at": "2026-12-18T01:38:00Z",
-    "phase_deadline": "2026-12-18T07:38:00Z",
+    "phase": "play_2",
+    "phase_started_at": "2026-12-18T02:29:21Z",
+    "phase_deadline": "2026-12-18T17:38:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -65,18 +65,64 @@
         {
           "word": "Toronto",
           "by": "seed"
+        },
+        {
+          "word": "Ottawa",
+          "by": "937475665"
+        },
+        {
+          "word": "Alliston",
+          "by": "926364682"
+        },
+        {
+          "word": "Nipissing",
+          "by": "925667633"
+        },
+        {
+          "word": "Galveston",
+          "by": "937475665"
         }
       ],
-      "turn_index": 0,
+      "turn_index": 4,
       "current_turn": {
-        "user_id": "937475665",
-        "name": "Jessica Heisler",
-        "needs_letter": "O",
-        "started_at": "2026-12-18T01:38:00Z",
-        "deadline": "2026-12-18T03:38:00Z",
-        "warned": false
+        "user_id": "926364682",
+        "name": "Theresa Boyd",
+        "needs_letter": "N",
+        "started_at": "2026-12-18T13:38:00Z",
+        "deadline": "2026-12-18T15:38:00Z",
+        "warned": false,
+        "note": "Turn opened 02:29Z but no GM run until 13:38Z and she was never prompted; turn restarted at 13:38Z instead of timing out"
       },
-      "turns": [],
+      "turns": [
+        {
+          "user_id": "937475665",
+          "name": "Jessica Heisler",
+          "word": "Ottawa",
+          "valid": true,
+          "at": "2026-12-18T01:47:30Z"
+        },
+        {
+          "user_id": "926364682",
+          "name": "Theresa Boyd",
+          "word": "Alliston",
+          "valid": true,
+          "at": "2026-12-18T01:55:36Z"
+        },
+        {
+          "user_id": "925667633",
+          "name": "Jack Menna",
+          "word": "Nipissing",
+          "valid": true,
+          "at": "2026-12-18T02:27:23Z"
+        },
+        {
+          "user_id": "937475665",
+          "name": "Jessica Heisler",
+          "word": "Galveston",
+          "valid": true,
+          "at": "2026-12-18T02:29:21Z"
+        }
+      ],
       "skips": {}
     }
   },
@@ -689,7 +735,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-18T01:38:00Z",
+  "last_checked_at": "2026-12-18T13:38:00Z",
   "round_history": [
     {
       "round": 3,
