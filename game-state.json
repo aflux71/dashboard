@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 18,
+  "total_rounds_played": 19,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,109 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "word_chain",
-    "round_number": 19,
-    "status": "active",
-    "phase": "play_2",
-    "phase_started_at": "2026-12-18T02:29:21Z",
-    "phase_deadline": "2026-12-18T17:38:00Z",
-    "registered_players": [
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      },
-      {
-        "user_id": "937475665",
-        "name": "Jessica Heisler"
-      },
-      {
-        "user_id": "925667633",
-        "name": "Jack Menna"
-      }
-    ],
-    "game_data": {
-      "theme": "Countries & Cities",
-      "player_order": [
-        {
-          "user_id": "937475665",
-          "name": "Jessica Heisler"
-        },
-        {
-          "user_id": "926364682",
-          "name": "Theresa Boyd"
-        },
-        {
-          "user_id": "925667633",
-          "name": "Jack Menna"
-        }
-      ],
-      "laps": 2,
-      "chain": [
-        {
-          "word": "Toronto",
-          "by": "seed"
-        },
-        {
-          "word": "Ottawa",
-          "by": "937475665"
-        },
-        {
-          "word": "Alliston",
-          "by": "926364682"
-        },
-        {
-          "word": "Nipissing",
-          "by": "925667633"
-        },
-        {
-          "word": "Galveston",
-          "by": "937475665"
-        }
-      ],
-      "turn_index": 4,
-      "current_turn": {
-        "user_id": "926364682",
-        "name": "Theresa Boyd",
-        "needs_letter": "N",
-        "started_at": "2026-12-18T13:38:00Z",
-        "deadline": "2026-12-18T15:38:00Z",
-        "warned": false,
-        "note": "Turn opened 02:29Z but no GM run until 13:38Z and she was never prompted; turn restarted at 13:38Z instead of timing out"
-      },
-      "turns": [
-        {
-          "user_id": "937475665",
-          "name": "Jessica Heisler",
-          "word": "Ottawa",
-          "valid": true,
-          "at": "2026-12-18T01:47:30Z"
-        },
-        {
-          "user_id": "926364682",
-          "name": "Theresa Boyd",
-          "word": "Alliston",
-          "valid": true,
-          "at": "2026-12-18T01:55:36Z"
-        },
-        {
-          "user_id": "925667633",
-          "name": "Jack Menna",
-          "word": "Nipissing",
-          "valid": true,
-          "at": "2026-12-18T02:27:23Z"
-        },
-        {
-          "user_id": "937475665",
-          "name": "Jessica Heisler",
-          "word": "Galveston",
-          "valid": true,
-          "at": "2026-12-18T02:29:21Z"
-        }
-      ],
-      "skips": {}
-    }
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -250,9 +148,9 @@
     },
     "926364682": {
       "name": "Theresa Boyd",
-      "games": 12,
-      "wins": 6,
-      "points": 757,
+      "games": 13,
+      "wins": 7,
+      "points": 802,
       "by_type": {
         "spy": {
           "games": 2,
@@ -265,9 +163,9 @@
           "points": 150
         },
         "word_chain": {
-          "games": 2,
-          "wins": 2,
-          "points": 90
+          "games": 3,
+          "wins": 3,
+          "points": 135
         },
         "brain_teaser": {
           "answered": 10,
@@ -306,9 +204,9 @@
     },
     "937475665": {
       "name": "Jessica Heisler",
-      "games": 4,
-      "wins": 1,
-      "points": 120,
+      "games": 5,
+      "wins": 2,
+      "points": 165,
       "by_type": {
         "spy": {
           "games": 1,
@@ -326,9 +224,9 @@
           "points": 20
         },
         "word_chain": {
-          "games": 1,
-          "wins": 1,
-          "points": 45
+          "games": 2,
+          "wins": 2,
+          "points": 90
         },
         "brain_teaser": {
           "answered": 1,
@@ -465,9 +363,9 @@
     },
     "925667633": {
       "name": "Jack Menna",
-      "games": 9,
-      "wins": 4,
-      "points": 790,
+      "games": 10,
+      "wins": 5,
+      "points": 835,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -503,9 +401,9 @@
           "points": 240
         },
         "word_chain": {
-          "games": 1,
-          "wins": 0,
-          "points": 5
+          "games": 2,
+          "wins": 1,
+          "points": 50
         },
         "would_you_rather": {
           "games": 1,
@@ -711,7 +609,8 @@
         "Rebus: 🌟 + 🐟 — what creature am I?",
         "A lavender candle and a sachet cost $11 together. The candle costs $10 more than the sachet. How much does the sachet cost?",
         "What has to be broken before you can use it?",
-        "Number sequence: 2, 3, 5, 9, 17, ?"
+        "Number sequence: 2, 3, 5, 9, 17, ?",
+        "I'm tall when I'm young and short when I'm old. Light me up and I'll cry without a sound. What am I?"
       ]
     }
   },
@@ -726,16 +625,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 19,
-    "last_posted_at": "2026-12-17T15:38:00Z",
-    "active": null
+    "count": 20,
+    "last_posted_at": "2026-12-18T15:39:00Z",
+    "active": {
+      "number": 20,
+      "category": "Riddle",
+      "question": "I'm tall when I'm young and short when I'm old. Light me up and I'll cry without a sound. What am I?",
+      "answer": "A candle",
+      "accepted_answers": [
+        "candle",
+        "a candle",
+        "candles",
+        "wax candle"
+      ],
+      "explanation": "A candle starts tall, burns down shorter, and 'cries' drips of wax.",
+      "posted_at": "2026-12-18T15:39:00Z",
+      "deadline": "2026-12-18T21:39:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-18T13:38:00Z",
+  "last_game_completed_at": "2026-12-18T15:40:00Z",
+  "last_checked_at": "2026-12-18T15:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -919,6 +833,27 @@
       "type": "trivia",
       "result": "cancelled — 1/2 min players (Theresa Boyd)",
       "completed_at": "2026-12-17T01:38:00Z"
+    },
+    {
+      "round": 19,
+      "type": "word_chain",
+      "theme": "Countries & Cities",
+      "chain": [
+        "Toronto",
+        "Ottawa",
+        "Alliston",
+        "Nipissing",
+        "Galveston",
+        "Newmarket",
+        "Tweed"
+      ],
+      "result": "3-way tie: Jessica, Theresa, Jack 45 each (2 words + most-words +15 + longest streak +10); no skips",
+      "final_scores": {
+        "937475665": 45,
+        "926364682": 45,
+        "925667633": 45
+      },
+      "completed_at": "2026-12-18T15:40:00Z"
     }
   ]
 }
