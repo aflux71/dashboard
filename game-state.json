@@ -641,7 +641,29 @@
       "explanation": "A candle starts tall, burns down shorter, and 'cries' drips of wax.",
       "posted_at": "2026-12-18T15:39:00Z",
       "deadline": "2026-12-18T21:39:00Z",
-      "answers": {}
+      "answers": {
+        "937475665": {
+          "name": "Jessica Heisler",
+          "answer": "candlestick",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "930774040": {
+          "name": "Pascal Vanderwalt",
+          "answer": "candle",
+          "correct": true,
+          "first": false,
+          "points": 5
+        },
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "Italians",
+          "correct": false,
+          "first": false,
+          "points": 0
+        }
+      }
     }
   },
   "challenges": {
@@ -649,7 +671,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-18T15:40:00Z",
-  "last_checked_at": "2026-12-18T15:40:00Z",
+  "last_checked_at": "2026-12-18T17:38:00Z",
   "round_history": [
     {
       "round": 3,
