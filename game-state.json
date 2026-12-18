@@ -26,10 +26,10 @@
   "current_game": {
     "type": "word_chain",
     "round_number": 19,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-17T13:38:00Z",
-    "phase_deadline": "2026-12-18T01:38:00Z",
+    "status": "active",
+    "phase": "play_1",
+    "phase_started_at": "2026-12-18T01:38:00Z",
+    "phase_deadline": "2026-12-18T07:38:00Z",
     "registered_players": [
       {
         "user_id": "926364682",
@@ -44,7 +44,41 @@
         "name": "Jack Menna"
       }
     ],
-    "game_data": {}
+    "game_data": {
+      "theme": "Countries & Cities",
+      "player_order": [
+        {
+          "user_id": "937475665",
+          "name": "Jessica Heisler"
+        },
+        {
+          "user_id": "926364682",
+          "name": "Theresa Boyd"
+        },
+        {
+          "user_id": "925667633",
+          "name": "Jack Menna"
+        }
+      ],
+      "laps": 2,
+      "chain": [
+        {
+          "word": "Toronto",
+          "by": "seed"
+        }
+      ],
+      "turn_index": 0,
+      "current_turn": {
+        "user_id": "937475665",
+        "name": "Jessica Heisler",
+        "needs_letter": "O",
+        "started_at": "2026-12-18T01:38:00Z",
+        "deadline": "2026-12-18T03:38:00Z",
+        "warned": false
+      },
+      "turns": [],
+      "skips": {}
+    }
   },
   "players": {
     "878083896": {
@@ -554,7 +588,8 @@
     "word_chain": {
       "themes": [
         "Food & Drink",
-        "Animals"
+        "Animals",
+        "Countries & Cities"
       ]
     },
     "two_truths": {
@@ -654,7 +689,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-17T01:38:00Z",
-  "last_checked_at": "2026-12-17T23:38:00Z",
+  "last_checked_at": "2026-12-18T01:38:00Z",
   "round_history": [
     {
       "round": 3,
