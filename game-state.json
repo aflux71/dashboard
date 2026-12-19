@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 4,
+    "rotation_index": 5,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "emoji_pictionary",
+    "round_number": 21,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-19T17:40:00Z",
+    "phase_deadline": "2026-12-20T05:40:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -150,7 +159,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 802,
+      "points": 818,
       "by_type": {
         "spy": {
           "games": 2,
@@ -187,8 +196,8 @@
           "points": 105
         },
         "solo": {
-          "played": 16,
-          "points": 57
+          "played": 20,
+          "points": 73
         },
         "would_you_rather": {
           "games": 1,
@@ -365,7 +374,7 @@
       "name": "Jack Menna",
       "games": 10,
       "wins": 5,
-      "points": 835,
+      "points": 855,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -397,8 +406,8 @@
           "points": 15
         },
         "solo": {
-          "played": 52,
-          "points": 240
+          "played": 56,
+          "points": 260
         },
         "word_chain": {
           "games": 2,
@@ -634,7 +643,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-19T13:40:00Z",
-  "last_checked_at": "2026-12-19T15:38:00Z",
+  "last_checked_at": "2026-12-19T17:40:00Z",
   "round_history": [
     {
       "round": 3,
