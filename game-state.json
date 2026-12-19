@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 19,
+  "total_rounds_played": 20,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,16 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "two_truths",
-    "round_number": 20,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-18T21:40:00Z",
-    "phase_deadline": "2026-12-19T09:40:00Z",
-    "registered_players": [],
-    "game_data": {}
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -642,8 +633,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-18T15:40:00Z",
-  "last_checked_at": "2026-12-19T01:38:00Z",
+  "last_game_completed_at": "2026-12-19T13:40:00Z",
+  "last_checked_at": "2026-12-19T13:40:00Z",
   "round_history": [
     {
       "round": 3,
@@ -848,6 +839,12 @@
         "925667633": 45
       },
       "completed_at": "2026-12-18T15:40:00Z"
+    },
+    {
+      "round": 20,
+      "type": "two_truths",
+      "result": "cancelled — 0/4 min players (no sign-ups)",
+      "completed_at": "2026-12-19T13:40:00Z"
     }
   ]
 }
