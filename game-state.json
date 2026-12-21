@@ -30,7 +30,12 @@
     "phase": "registration",
     "phase_started_at": "2026-12-21T17:38:00Z",
     "phase_deadline": "2026-12-22T05:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -677,7 +682,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-21T13:38:00Z",
-  "last_checked_at": "2026-12-21T17:38:00Z",
+  "last_checked_at": "2026-12-21T19:38:00Z",
   "round_history": [
     {
       "round": 3,
