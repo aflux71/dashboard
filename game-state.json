@@ -5,7 +5,7 @@
     "unique_name": "gamemaster",
     "api_endpoint": "https://cliq.zoho.com/api/v2/bots/gamemaster/message"
   },
-  "total_rounds_played": 21,
+  "total_rounds_played": 22,
   "schedule": {
     "auto_start": true,
     "hours_between_games": 4,
@@ -23,21 +23,7 @@
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": {
-    "type": "price_is_right",
-    "round_number": 22,
-    "status": "registration",
-    "phase": "registration",
-    "phase_started_at": "2026-12-20T17:38:00Z",
-    "phase_deadline": "2026-12-21T05:38:00Z",
-    "registered_players": [
-      {
-        "user_id": "926364682",
-        "name": "Theresa Boyd"
-      }
-    ],
-    "game_data": {}
-  },
+  "current_game": null,
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -379,7 +365,7 @@
       "name": "Jack Menna",
       "games": 10,
       "wins": 5,
-      "points": 855,
+      "points": 875,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -411,8 +397,8 @@
           "points": 15
         },
         "solo": {
-          "played": 56,
-          "points": 260
+          "played": 60,
+          "points": 280
         },
         "word_chain": {
           "games": 2,
@@ -647,8 +633,8 @@
     "active": null,
     "history": []
   },
-  "last_game_completed_at": "2026-12-20T13:38:00Z",
-  "last_checked_at": "2026-12-21T01:38:00Z",
+  "last_game_completed_at": "2026-12-21T13:38:00Z",
+  "last_checked_at": "2026-12-21T13:38:00Z",
   "round_history": [
     {
       "round": 3,
@@ -865,6 +851,12 @@
       "type": "emoji_pictionary",
       "result": "cancelled — 1/3 min players (Jack Menna)",
       "completed_at": "2026-12-20T13:38:00Z"
+    },
+    {
+      "round": 22,
+      "type": "price_is_right",
+      "result": "cancelled — 1/2 min players (Theresa Boyd)",
+      "completed_at": "2026-12-21T13:38:00Z"
     }
   ]
 }
