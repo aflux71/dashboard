@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 6,
+    "rotation_index": 7,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "would_you_rather",
+    "round_number": 23,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-21T17:38:00Z",
+    "phase_deadline": "2026-12-22T05:38:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -645,7 +654,22 @@
       "explanation": "Roosters are male, so there's no egg to roll anywhere.",
       "posted_at": "2026-12-21T15:38:00Z",
       "deadline": "2026-12-21T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "925667633": {
+          "name": "Jack Menna",
+          "answer": "front side",
+          "correct": false,
+          "first": false,
+          "points": 0
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "none. Roosters don't lay eggs.",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -653,7 +677,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-21T13:38:00Z",
-  "last_checked_at": "2026-12-21T15:38:00Z",
+  "last_checked_at": "2026-12-21T17:38:00Z",
   "round_history": [
     {
       "round": 3,
