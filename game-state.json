@@ -611,7 +611,8 @@
         "What has to be broken before you can use it?",
         "Number sequence: 2, 3, 5, 9, 17, ?",
         "I'm tall when I'm young and short when I'm old. Light me up and I'll cry without a sound. What am I?",
-        "A rooster lays an egg right on the peak of the barn roof at the lavender farm. Which side of the roof does the egg roll down?"
+        "A rooster lays an egg right on the peak of the barn roof at the lavender farm. Which side of the roof does the egg roll down?",
+        "If 3 elves can wrap 3 gifts in 3 minutes, how many elves does it take to wrap 100 gifts in 100 minutes?"
       ]
     }
   },
@@ -626,16 +627,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 21,
-    "last_posted_at": "2026-12-21T15:38:00Z",
-    "active": null
+    "count": 22,
+    "last_posted_at": "2026-12-22T15:38:00Z",
+    "active": {
+      "number": 22,
+      "category": "Quick math",
+      "question": "If 3 elves can wrap 3 gifts in 3 minutes, how many elves does it take to wrap 100 gifts in 100 minutes?",
+      "answer": "3 elves",
+      "accepted_answers": [
+        "3",
+        "three",
+        "3 elves",
+        "three elves"
+      ],
+      "explanation": "3 elves wrap 1 gift per minute between them, so the same 3 elves wrap 100 gifts in 100 minutes.",
+      "posted_at": "2026-12-22T15:38:00Z",
+      "deadline": "2026-12-22T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-22T13:38:00Z",
-  "last_checked_at": "2026-12-22T13:38:00Z",
+  "last_checked_at": "2026-12-22T15:38:00Z",
   "round_history": [
     {
       "round": 3,
