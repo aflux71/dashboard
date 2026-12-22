@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 7,
+    "rotation_index": 0,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "hangman",
+    "round_number": 24,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-22T17:38:00Z",
+    "phase_deadline": "2026-12-23T05:38:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -643,7 +652,22 @@
       "explanation": "3 elves wrap 1 gift per minute between them, so the same 3 elves wrap 100 gifts in 100 minutes.",
       "posted_at": "2026-12-22T15:38:00Z",
       "deadline": "2026-12-22T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "937475665": {
+          "name": "Jessica Heisler",
+          "answer": "299",
+          "correct": false,
+          "first": false,
+          "points": 0
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "3",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -651,7 +675,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-22T13:38:00Z",
-  "last_checked_at": "2026-12-22T15:38:00Z",
+  "last_checked_at": "2026-12-22T17:38:00Z",
   "round_history": [
     {
       "round": 3,
