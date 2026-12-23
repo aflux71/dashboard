@@ -168,7 +168,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 841,
+      "points": 851,
       "by_type": {
         "spy": {
           "games": 2,
@@ -186,10 +186,10 @@
           "points": 135
         },
         "brain_teaser": {
-          "answered": 12,
-          "correct": 12,
-          "firsts": 8,
-          "points": 100
+          "answered": 13,
+          "correct": 13,
+          "firsts": 9,
+          "points": 110
         },
         "emoji_pictionary": {
           "games": 2,
@@ -383,7 +383,7 @@
       "name": "Jack Menna",
       "games": 10,
       "wins": 5,
-      "points": 895,
+      "points": 900,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -391,10 +391,10 @@
           "points": 45
         },
         "brain_teaser": {
-          "answered": 10,
-          "correct": 8,
+          "answered": 11,
+          "correct": 9,
           "firsts": 4,
-          "points": 60
+          "points": 65
         },
         "emoji_pictionary": {
           "games": 2,
@@ -648,41 +648,14 @@
     "answer_hours": 6,
     "count": 23,
     "last_posted_at": "2026-12-23T15:38:00Z",
-    "active": {
-      "number": 23,
-      "category": "Word puzzle",
-      "question": "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?",
-      "answer": "Tinsel",
-      "accepted_answers": [
-        "tinsel"
-      ],
-      "explanation": "S-I-L-E-N-T rearranges to T-I-N-S-E-L.",
-      "posted_at": "2026-12-23T15:38:00Z",
-      "deadline": "2026-12-23T21:38:00Z",
-      "answers": {
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "Tinsel",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "925667633": {
-          "name": "Jack Menna",
-          "answer": "tinsel",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-23T13:38:00Z",
-  "last_checked_at": "2026-12-23T19:38:00Z",
+  "last_checked_at": "2026-12-23T21:38:46Z",
   "round_history": [
     {
       "round": 3,
