@@ -30,7 +30,16 @@
     "phase": "registration",
     "phase_started_at": "2026-12-23T17:38:00Z",
     "phase_deadline": "2026-12-24T05:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      },
+      {
+        "user_id": "925667633",
+        "name": "Jack Menna"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -159,7 +168,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 838,
+      "points": 841,
       "by_type": {
         "spy": {
           "games": 2,
@@ -196,8 +205,8 @@
           "points": 105
         },
         "solo": {
-          "played": 20,
-          "points": 73
+          "played": 21,
+          "points": 76
         },
         "would_you_rather": {
           "games": 1,
@@ -673,7 +682,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-23T13:38:00Z",
-  "last_checked_at": "2026-12-23T17:38:00Z",
+  "last_checked_at": "2026-12-23T19:38:00Z",
   "round_history": [
     {
       "round": 3,
