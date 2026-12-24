@@ -613,7 +613,8 @@
         "I'm tall when I'm young and short when I'm old. Light me up and I'll cry without a sound. What am I?",
         "A rooster lays an egg right on the peak of the barn roof at the lavender farm. Which side of the roof does the egg roll down?",
         "If 3 elves can wrap 3 gifts in 3 minutes, how many elves does it take to wrap 100 gifts in 100 minutes?",
-        "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?"
+        "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?",
+        "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?"
       ]
     }
   },
@@ -628,16 +629,28 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 23,
-    "last_posted_at": "2026-12-23T15:38:00Z",
-    "active": null
+    "count": 24,
+    "last_posted_at": "2026-12-24T15:38:00Z",
+    "active": {
+      "number": 24,
+      "category": "Logic",
+      "question": "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
+      "answer": "Cupid",
+      "accepted_answers": [
+        "cupid"
+      ],
+      "explanation": "Comet and Vixen finished back to back and Dasher beat Cupid without winning, so the only order that works is Comet, Vixen, Dasher, Cupid.",
+      "posted_at": "2026-12-24T15:38:00Z",
+      "deadline": "2026-12-24T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-24T13:38:00Z",
-  "last_checked_at": "2026-12-24T13:38:43Z",
+  "last_checked_at": "2026-12-24T15:38:50Z",
   "round_history": [
     {
       "round": 3,
