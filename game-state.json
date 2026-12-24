@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 1,
+    "rotation_index": 2,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "trivia",
+    "round_number": 26,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-24T17:38:00Z",
+    "phase_deadline": "2026-12-25T05:38:00Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -642,7 +651,22 @@
       "explanation": "Comet and Vixen finished back to back and Dasher beat Cupid without winning, so the only order that works is Comet, Vixen, Dasher, Cupid.",
       "posted_at": "2026-12-24T15:38:00Z",
       "deadline": "2026-12-24T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "937475665": {
+          "name": "Jessica Heisler",
+          "answer": "cupid",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "Cupid",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -650,7 +674,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-24T13:38:00Z",
-  "last_checked_at": "2026-12-24T15:38:50Z",
+  "last_checked_at": "2026-12-24T17:39:30Z",
   "round_history": [
     {
       "round": 3,
