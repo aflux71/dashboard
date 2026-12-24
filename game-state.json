@@ -164,7 +164,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 851,
+      "points": 856,
       "by_type": {
         "spy": {
           "games": 2,
@@ -182,10 +182,10 @@
           "points": 135
         },
         "brain_teaser": {
-          "answered": 13,
-          "correct": 13,
+          "answered": 14,
+          "correct": 14,
           "firsts": 9,
-          "points": 110
+          "points": 115
         },
         "emoji_pictionary": {
           "games": 2,
@@ -220,7 +220,7 @@
       "name": "Jessica Heisler",
       "games": 5,
       "wins": 2,
-      "points": 175,
+      "points": 185,
       "by_type": {
         "spy": {
           "games": 1,
@@ -243,10 +243,10 @@
           "points": 90
         },
         "brain_teaser": {
-          "answered": 3,
-          "correct": 2,
-          "firsts": 2,
-          "points": 20
+          "answered": 4,
+          "correct": 3,
+          "firsts": 3,
+          "points": 30
         }
       }
     },
@@ -645,41 +645,14 @@
     "answer_hours": 6,
     "count": 24,
     "last_posted_at": "2026-12-24T15:38:00Z",
-    "active": {
-      "number": 24,
-      "category": "Logic",
-      "question": "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
-      "answer": "Cupid",
-      "accepted_answers": [
-        "cupid"
-      ],
-      "explanation": "Comet and Vixen finished back to back and Dasher beat Cupid without winning, so the only order that works is Comet, Vixen, Dasher, Cupid.",
-      "posted_at": "2026-12-24T15:38:00Z",
-      "deadline": "2026-12-24T21:38:00Z",
-      "answers": {
-        "937475665": {
-          "name": "Jessica Heisler",
-          "answer": "cupid",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "Cupid",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-24T13:38:00Z",
-  "last_checked_at": "2026-12-24T19:39:30Z",
+  "last_checked_at": "2026-12-24T21:38:58Z",
   "round_history": [
     {
       "round": 3,
