@@ -30,7 +30,12 @@
     "phase": "registration",
     "phase_started_at": "2026-12-24T17:38:00Z",
     "phase_deadline": "2026-12-25T05:38:00Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -374,7 +379,7 @@
       "name": "Jack Menna",
       "games": 10,
       "wins": 5,
-      "points": 900,
+      "points": 920,
       "by_type": {
         "trivia": {
           "games": 2,
@@ -406,8 +411,8 @@
           "points": 15
         },
         "solo": {
-          "played": 64,
-          "points": 300
+          "played": 68,
+          "points": 320
         },
         "word_chain": {
           "games": 2,
@@ -674,7 +679,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-24T13:38:00Z",
-  "last_checked_at": "2026-12-24T17:39:30Z",
+  "last_checked_at": "2026-12-24T19:39:30Z",
   "round_history": [
     {
       "round": 3,
