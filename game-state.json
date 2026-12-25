@@ -159,7 +159,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 856,
+      "points": 861,
       "by_type": {
         "spy": {
           "games": 2,
@@ -177,10 +177,10 @@
           "points": 135
         },
         "brain_teaser": {
-          "answered": 14,
-          "correct": 14,
+          "answered": 15,
+          "correct": 15,
           "firsts": 9,
-          "points": 115
+          "points": 120
         },
         "emoji_pictionary": {
           "games": 2,
@@ -215,7 +215,7 @@
       "name": "Jessica Heisler",
       "games": 5,
       "wins": 2,
-      "points": 185,
+      "points": 195,
       "by_type": {
         "spy": {
           "games": 1,
@@ -238,10 +238,10 @@
           "points": 90
         },
         "brain_teaser": {
-          "answered": 4,
-          "correct": 3,
-          "firsts": 3,
-          "points": 30
+          "answered": 5,
+          "correct": 4,
+          "firsts": 4,
+          "points": 40
         }
       }
     },
@@ -641,47 +641,14 @@
     "answer_hours": 6,
     "count": 25,
     "last_posted_at": "2026-12-25T15:38:00Z",
-    "active": {
-      "number": 25,
-      "category": "Riddle",
-      "question": "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?",
-      "answer": "A Christmas tree",
-      "accepted_answers": [
-        "christmas tree",
-        "a christmas tree",
-        "xmas tree",
-        "tree",
-        "pine tree",
-        "fir tree",
-        "evergreen"
-      ],
-      "explanation": "All those needles and not a single stitch, just ornaments and a January trip to the curb.",
-      "posted_at": "2026-12-25T15:38:00Z",
-      "deadline": "2026-12-25T21:38:00Z",
-      "answers": {
-        "937475665": {
-          "name": "Jessica Heisler",
-          "answer": "Christmas tree 🎄",
-          "correct": true,
-          "first": true,
-          "points": 10
-        },
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "Christmas tree",
-          "correct": true,
-          "first": false,
-          "points": 5
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-25T13:38:00Z",
-  "last_checked_at": "2026-12-25T19:38:39Z",
+  "last_checked_at": "2026-12-25T21:38:42Z",
   "round_history": [
     {
       "round": 3,
