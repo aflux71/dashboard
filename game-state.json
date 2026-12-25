@@ -30,7 +30,12 @@
     "phase": "registration",
     "phase_started_at": "2026-12-25T17:39:04Z",
     "phase_deadline": "2026-12-26T05:39:04Z",
-    "registered_players": [],
+    "registered_players": [
+      {
+        "user_id": "926364682",
+        "name": "Theresa Boyd"
+      }
+    ],
     "game_data": {}
   },
   "players": {
@@ -648,7 +653,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-25T13:38:00Z",
-  "last_checked_at": "2026-12-25T21:38:42Z",
+  "last_checked_at": "2026-12-25T23:38:42Z",
   "round_history": [
     {
       "round": 3,
