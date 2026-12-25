@@ -19,11 +19,20 @@
       "would_you_rather",
       "hangman"
     ],
-    "rotation_index": 2,
+    "rotation_index": 3,
     "registration_hours": 12,
     "default_phase_hours": 8
   },
-  "current_game": null,
+  "current_game": {
+    "type": "word_chain",
+    "round_number": 27,
+    "status": "registration",
+    "phase": "registration",
+    "phase_started_at": "2026-12-25T17:39:04Z",
+    "phase_deadline": "2026-12-26T05:39:04Z",
+    "registered_players": [],
+    "game_data": {}
+  },
   "players": {
     "878083896": {
       "name": "Tracy Kent",
@@ -649,7 +658,22 @@
       "explanation": "All those needles and not a single stitch, just ornaments and a January trip to the curb.",
       "posted_at": "2026-12-25T15:38:00Z",
       "deadline": "2026-12-25T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "937475665": {
+          "name": "Jessica Heisler",
+          "answer": "Christmas tree 🎄",
+          "correct": true,
+          "first": true,
+          "points": 10
+        },
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "Christmas tree",
+          "correct": true,
+          "first": false,
+          "points": 5
+        }
+      }
     }
   },
   "challenges": {
@@ -657,7 +681,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-25T13:38:00Z",
-  "last_checked_at": "2026-12-25T15:38:48Z",
+  "last_checked_at": "2026-12-25T17:39:04Z",
   "round_history": [
     {
       "round": 3,
