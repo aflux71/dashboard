@@ -614,7 +614,8 @@
         "A rooster lays an egg right on the peak of the barn roof at the lavender farm. Which side of the roof does the egg roll down?",
         "If 3 elves can wrap 3 gifts in 3 minutes, how many elves does it take to wrap 100 gifts in 100 minutes?",
         "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?",
-        "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?"
+        "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
+        "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?"
       ]
     }
   },
@@ -629,16 +630,34 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 24,
-    "last_posted_at": "2026-12-24T15:38:00Z",
-    "active": null
+    "count": 25,
+    "last_posted_at": "2026-12-25T15:38:00Z",
+    "active": {
+      "number": 25,
+      "category": "Riddle",
+      "question": "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?",
+      "answer": "A Christmas tree",
+      "accepted_answers": [
+        "christmas tree",
+        "a christmas tree",
+        "xmas tree",
+        "tree",
+        "pine tree",
+        "fir tree",
+        "evergreen"
+      ],
+      "explanation": "All those needles and not a single stitch, just ornaments and a January trip to the curb.",
+      "posted_at": "2026-12-25T15:38:00Z",
+      "deadline": "2026-12-25T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-25T13:38:00Z",
-  "last_checked_at": "2026-12-25T13:38:56Z",
+  "last_checked_at": "2026-12-25T15:38:48Z",
   "round_history": [
     {
       "round": 3,
