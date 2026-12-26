@@ -59,7 +59,7 @@ Load via ToolSearch if not available:
 4. Determine what to do based on `current_game` status, counting bot-inbox DMs as player DMs
 5. Take action on the main game
 6. Run the **Store Wars** tick (below)
-7. Run the **Brain Teaser** side event — read `games/brain_teaser.md` and follow its *Each Run* steps. It's independent of the main game and runs whether or not a game is active.
+7. Run the **Store test** (below) if `store_test` is scheduled or open, then the **Brain Teaser** side event — read `games/brain_teaser.md` and follow its *Each Run* steps. It's independent of the main game and runs whether or not a game is active.
 8. Update state, commit and push, then acknowledge the bot inbox
 
 ### Store Wars (Battleship) tick
@@ -68,6 +68,18 @@ Store Wars runs entirely inside the bot (players DM `fire Elora B4`; the server 
 curl -s -m 60 -X POST -H "Content-Type: application/json" -d '{"action":"tick"}' https://game-master-4673b1ce.base44.app/api/battleship
 ```
 Once a day (first run after 8am Toronto) the server posts the battle report image and DMs "shots reloaded" to everyone who has fired. Other runs answer `"not due"`; no action. `{"action":"status"}` gives counts (never ship positions). Starting, launching (`go_public`) and ending seasons are Robert's call: don't do them unless he asks. Store Wars points arrive in the bot inbox scores with `game: "battleship"`.
+
+### Store test (one-off, approved by Robert Dec 26, 2026)
+Runs even while the rotation is on hold. State: `store_test` in `game-state.json`; skip if missing or `status` is `done` or `missed`. Post only in `store_test.chat_id` (#bubble factory), and only the two messages below. This is a staff work chat: read nothing else in it into game state.
+
+1. **`scheduled`**, and now is between `post_on_or_after` and `post_before`:
+   - First `list_messages` on the chat (since `post_on_or_after`). If the test message is already there, don't post again; use its id.
+   - Otherwise post `store_test.text` with `ZohoCliq_send_message_to_chat` (it posts as Robert; `/api/send` can't reach this chat), then get the id with `list_messages`.
+   - Add each emoji in `options` with `ZohoCliq_add_reaction`, so staff only have to tap. Save `message_id`, set `status` to `open`, commit and push.
+   - If now is past `post_before` and nothing was posted, set `status` to `missed` and notify Robert.
+2. **`open`**, before `closes_at`: post nothing.
+3. **`open`**, at or after `closes_at`: `ZohoCliq_list_reactions` on `message_id`. Ignore every reaction by Robert (`855006401`): those are the starter emojis. If someone tapped several, count only their latest. Save `votes` and `result`, set `status` to `done`, commit and push, then post one message starting "🎮 **Game Master**" with the winning mascot (or the tie, or that nobody voted), the vote count, and thanks. No points.
+4. Send Robert one PushNotification with the result and how many people voted. If posting or reactions fail at any step, notify him with what failed.
 
 ### Bot Inbox & Solo Points
 Players DM the Game Master bot. The Base44 app **Game Master** (https://game-master-4673b1ce.base44.app, setup in `cliq/README.md`) runs solo games there and keeps every other DM for you.
