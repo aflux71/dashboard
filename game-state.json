@@ -7,7 +7,7 @@
   },
   "total_rounds_played": 27,
   "schedule": {
-    "auto_start": true,
+    "auto_start": false,
     "hours_between_games": 4,
     "rotation": [
       "spy",
@@ -21,7 +21,8 @@
     ],
     "rotation_index": 3,
     "registration_hours": 12,
-    "default_phase_hours": 8
+    "default_phase_hours": 8,
+    "hold_note": "Holiday hold requested by Robert on 2026-12-26: do not start or announce any rotation game until he says to resume (then set auto_start back to true). Brain teasers and solo games continue."
   },
   "current_game": null,
   "players": {
