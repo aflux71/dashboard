@@ -95,6 +95,8 @@ The key (`GM_AGENT_KEY`) is saved as a network credential on the cloud environme
    If this fails, put the score ids in `solo.pending_acks` (so they aren't counted twice), commit, and retry the ack next run; clear ids once acked.
 
 ### Status: No Active Game (current_game is null)
+**Hold check first:** if `schedule.hold_until` is set and today's Toronto date is earlier, start and announce nothing from the rotation. On the first run between 9am and 5pm Toronto on or after that date, set `auto_start` to true, remove `hold_until` and `hold_note`, and carry on below.
+
 If `schedule.auto_start` is true AND enough time has passed since `last_game_completed_at`:
 1. Pick the next game type from `schedule.rotation` using `schedule.rotation_index`
 2. Increment `rotation_index` (wrap around)
