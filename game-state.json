@@ -641,7 +641,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-27T13:38:36Z",
+  "last_checked_at": "2026-12-27T15:39:05Z",
   "round_history": [
     {
       "round": 3,
@@ -897,7 +897,7 @@
     }
   ],
   "store_test": {
-    "status": "scheduled",
+    "status": "open",
     "store": "bubble_factory",
     "chat_id": "CT_1424577154185318528_875375385",
     "post_on_or_after": "2026-12-27T15:00:00Z",
@@ -908,7 +908,7 @@
       "🐙": "Octopus",
       "🐳": "Whale"
     },
-    "message_id": null,
+    "message_id": "1798385931332_1665241945156",
     "votes": {},
     "result": null,
     "text": "🎮 **Game Master**\n\n🧪 **You've been selected, Bubble Factory!**\n\nYou're the first store to test a new store vs store game. It's only a test: no sign-up, and nothing counts for points.\n\n**Your first turn: pick your store's mascot.** Tap one of the emojis under this message.\n\n🦆 Duck\n🐙 Octopus\n🐳 Whale\n\nAnyone here can vote, and one tap is all it takes. Voting closes Monday at 4:30pm, so every shift gets a chance. 🎩"
