@@ -617,7 +617,8 @@
         "If 3 elves can wrap 3 gifts in 3 minutes, how many elves does it take to wrap 100 gifts in 100 minutes?",
         "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?",
         "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
-        "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?"
+        "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?",
+        "What 5-letter word sounds exactly the same when you take away its last four letters?"
       ]
     }
   },
@@ -632,16 +633,31 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 25,
-    "last_posted_at": "2026-12-25T15:38:00Z",
-    "active": null
+    "count": 26,
+    "last_posted_at": "2026-12-28T15:38:55Z",
+    "active": {
+      "number": 26,
+      "category": "Word Puzzle",
+      "question": "What 5-letter word sounds exactly the same when you take away its last four letters?",
+      "answer": "Queue",
+      "accepted_answers": [
+        "queue",
+        "queue (q)",
+        "q",
+        "a queue"
+      ],
+      "explanation": "Drop \"ueue\" and you're left with Q, which sounds just the same. The other four letters are only waiting in line.",
+      "posted_at": "2026-12-28T15:38:55Z",
+      "deadline": "2026-12-28T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-28T13:38:35Z",
+  "last_checked_at": "2026-12-28T15:38:55Z",
   "round_history": [
     {
       "round": 3,
