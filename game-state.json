@@ -649,7 +649,15 @@
       "explanation": "Drop \"ueue\" and you're left with Q, which sounds just the same. The other four letters are only waiting in line.",
       "posted_at": "2026-12-28T15:38:55Z",
       "deadline": "2026-12-28T21:38:00Z",
-      "answers": {}
+      "answers": {
+        "926364682": {
+          "name": "Theresa Boyd",
+          "answer": "What is Queue",
+          "correct": true,
+          "first": true,
+          "points": 10
+        }
+      }
     }
   },
   "challenges": {
@@ -657,7 +665,7 @@
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-28T15:38:55Z",
+  "last_checked_at": "2026-12-28T17:38:37Z",
   "round_history": [
     {
       "round": 3,
