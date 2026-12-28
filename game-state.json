@@ -152,7 +152,7 @@
       "name": "Theresa Boyd",
       "games": 13,
       "wins": 7,
-      "points": 861,
+      "points": 871,
       "by_type": {
         "spy": {
           "games": 2,
@@ -170,10 +170,10 @@
           "points": 135
         },
         "brain_teaser": {
-          "answered": 15,
-          "correct": 15,
-          "firsts": 9,
-          "points": 120
+          "answered": 16,
+          "correct": 16,
+          "firsts": 10,
+          "points": 130
         },
         "emoji_pictionary": {
           "games": 2,
@@ -635,37 +635,14 @@
     "answer_hours": 6,
     "count": 26,
     "last_posted_at": "2026-12-28T15:38:55Z",
-    "active": {
-      "number": 26,
-      "category": "Word Puzzle",
-      "question": "What 5-letter word sounds exactly the same when you take away its last four letters?",
-      "answer": "Queue",
-      "accepted_answers": [
-        "queue",
-        "queue (q)",
-        "q",
-        "a queue"
-      ],
-      "explanation": "Drop \"ueue\" and you're left with Q, which sounds just the same. The other four letters are only waiting in line.",
-      "posted_at": "2026-12-28T15:38:55Z",
-      "deadline": "2026-12-28T21:38:00Z",
-      "answers": {
-        "926364682": {
-          "name": "Theresa Boyd",
-          "answer": "What is Queue",
-          "correct": true,
-          "first": true,
-          "points": 10
-        }
-      }
-    }
+    "active": null
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-28T19:38:41Z",
+  "last_checked_at": "2026-12-28T21:38:53Z",
   "round_history": [
     {
       "round": 3,
@@ -921,7 +898,7 @@
     }
   ],
   "store_test": {
-    "status": "open",
+    "status": "done",
     "store": "bubble_factory",
     "chat_id": "CT_1424577154185318528_875375385",
     "post_on_or_after": "2026-12-27T15:00:00Z",
@@ -933,8 +910,17 @@
       "🐳": "Whale"
     },
     "message_id": "1798385931332_1665241945156",
-    "votes": {},
-    "result": null,
+    "votes": {
+      "925667633": {
+        "name": "Jack Menna",
+        "vote": "🐙"
+      },
+      "875533728": {
+        "name": "Rachel Meighan",
+        "vote": "🐙"
+      }
+    },
+    "result": "Octopus wins with 2 votes (Duck 0, Whale 0)",
     "text": "🎮 **Game Master**\n\n🧪 **You've been selected, Bubble Factory!**\n\nYou're the first store to test a new store vs store game. It's only a test: no sign-up, and nothing counts for points.\n\n**Your first turn: pick your store's mascot.** Tap one of the emojis under this message.\n\n🦆 Duck\n🐙 Octopus\n🐳 Whale\n\nAnyone here can vote, and one tap is all it takes. Voting closes Monday at 4:30pm, so every shift gets a chance. 🎩"
   }
 }
