@@ -618,7 +618,8 @@
         "Rearrange the letters of the word SILENT to spell something you'd hang on a Christmas tree. What is it?",
         "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
         "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?",
-        "What 5-letter word sounds exactly the same when you take away its last four letters?"
+        "What 5-letter word sounds exactly the same when you take away its last four letters?",
+        "Number sequence: 31, 28, 31, 30, 31, ?"
       ]
     }
   },
@@ -633,16 +634,29 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 26,
-    "last_posted_at": "2026-12-28T15:38:55Z",
-    "active": null
+    "count": 27,
+    "last_posted_at": "2026-12-29T15:38:47Z",
+    "active": {
+      "number": 27,
+      "category": "Number sequence",
+      "question": "What number comes next? 31, 28, 31, 30, 31, ?",
+      "answer": "30",
+      "accepted_answers": [
+        "30",
+        "thirty"
+      ],
+      "explanation": "They're the days in each month from January on, so June's 30 comes next.",
+      "posted_at": "2026-12-29T15:38:47Z",
+      "deadline": "2026-12-29T21:38:00Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-29T13:38:41Z",
+  "last_checked_at": "2026-12-29T15:38:47Z",
   "round_history": [
     {
       "round": 3,
