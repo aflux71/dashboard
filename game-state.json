@@ -619,7 +619,8 @@
         "Four reindeer race across the lavender field: Comet, Cupid, Dasher and Vixen. Vixen finished right behind Comet. Dasher beat Cupid, but Dasher didn't win. Who came last?",
         "I have thousands of needles, but I've never sewn a stitch. I get dressed up once a year, stand in the corner looking fabulous, and I'm usually kicked out by January. What am I?",
         "What 5-letter word sounds exactly the same when you take away its last four letters?",
-        "Number sequence: 31, 28, 31, 30, 31, ?"
+        "Number sequence: 31, 28, 31, 30, 31, ?",
+        "Ella says: \"The day before yesterday I was 10 years old. Next year I'll turn 13.\" She's telling the truth! What date is Ella's birthday?"
       ]
     }
   },
@@ -634,16 +635,32 @@
     "post_window_end_hour": 15,
     "min_hours_between": 20,
     "answer_hours": 6,
-    "count": 27,
-    "last_posted_at": "2026-12-29T15:38:47Z",
-    "active": null
+    "count": 28,
+    "last_posted_at": "2026-12-30T15:39:01Z",
+    "active": {
+      "number": 28,
+      "category": "Lateral Thinking",
+      "question": "Ella says: \"The day before yesterday I was 10 years old. Next year I'll turn 13.\" She's telling the truth! What date is Ella's birthday?",
+      "answer": "December 31",
+      "accepted_answers": [
+        "december 31",
+        "dec 31",
+        "31 december",
+        "new year's eve",
+        "last day of the year"
+      ],
+      "explanation": "She's speaking on January 1: she was 10 on December 30, turned 11 on December 31, turns 12 at the end of this year, and 13 next year.",
+      "posted_at": "2026-12-30T15:39:01Z",
+      "deadline": "2026-12-30T21:39:01Z",
+      "answers": {}
+    }
   },
   "challenges": {
     "active": null,
     "history": []
   },
   "last_game_completed_at": "2026-12-26T13:38:59Z",
-  "last_checked_at": "2026-12-30T13:38:49Z",
+  "last_checked_at": "2026-12-30T15:39:01Z",
   "round_history": [
     {
       "round": 3,
